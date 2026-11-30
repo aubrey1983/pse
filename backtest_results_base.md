@@ -1,6 +1,6 @@
 # Backtest Results
 
-**Date**: 2026-11-27
+**Date**: 2026-11-30
 **Period**: Last 3 Months
 
 **Objective**: Base
