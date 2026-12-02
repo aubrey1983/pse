@@ -1,6 +1,6 @@
 # Backtest Results
 
-**Date**: 2026-11-30
+**Date**: 2026-12-02
 **Period**: Last 3 Months
 
 **Objective**: Monthly Gain
