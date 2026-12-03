@@ -15,71 +15,28 @@
                 "pay_date": "N/A"
             }
         ],
-        "last_updated": "2026-12-02 07:45:23",
+        "last_updated": "2026-12-03 12:24:24",
         "status": "Open"
     },
-    "ABSP": {
-        "symbol": "ABSP",
+    "ABG": {
+        "symbol": "ABG",
         "pe_ratio": null,
-        "market_cap": 177011000.2,
-        "outstanding_shares": 85927670.0,
-        "high_52": 4.5,
-        "low_52": 1.35,
-        "eps": 0.0,
+        "market_cap": 6600000000.0,
+        "outstanding_shares": 300000000.0,
+        "high_52": 76.65,
+        "low_52": 14.0,
+        "eps": -0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:23",
-        "status": "Open"
-    },
-    "AB": {
-        "symbol": "AB",
-        "pe_ratio": null,
-        "market_cap": 5090000000.0,
-        "outstanding_shares": 2545000000.0,
-        "high_52": 2.63,
-        "low_52": 1.42,
-        "eps": 0.01,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:23",
-        "status": "Open"
-    },
-    "ACR": {
-        "symbol": "ACR",
-        "pe_ratio": null,
-        "market_cap": 5096115000.0,
-        "outstanding_shares": 6291500000.0,
-        "high_52": 1.48,
-        "low_52": 0.45,
-        "eps": 0.13,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.02,
-                "ex_date": "Jun 17, 2026",
-                "pay_date": "Jul 8, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:23",
-        "status": "Open"
-    },
-    "ABS": {
-        "symbol": "ABS",
-        "pe_ratio": null,
-        "market_cap": 2033656730.86,
-        "outstanding_shares": 899848111.0,
-        "high_52": 4.8,
-        "low_52": 1.75,
-        "eps": -4.88,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:23",
+        "last_updated": "2026-12-03 12:24:24",
         "status": "Open"
     },
     "ACEN": {
         "symbol": "ACEN",
         "pe_ratio": null,
-        "market_cap": 83936445707.1,
+        "market_cap": 80738866823.02,
         "outstanding_shares": 39969736051.0,
         "high_52": 3.53,
-        "low_52": 2.06,
+        "low_52": 1.97,
         "eps": 0.05,
         "div_history": [
             {
@@ -137,25 +94,13 @@
                 "pay_date": "Mar 2, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:23",
-        "status": "Open"
-    },
-    "ACE": {
-        "symbol": "ACE",
-        "pe_ratio": null,
-        "market_cap": 448171776.0,
-        "outstanding_shares": 344747520.0,
-        "high_52": 1.54,
-        "low_52": 1.1,
-        "eps": -0.31,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:23",
+        "last_updated": "2026-12-03 12:24:24",
         "status": "Open"
     },
     "AC": {
         "symbol": "AC",
         "pe_ratio": null,
-        "market_cap": 330372359752.5,
+        "market_cap": 325719227925.0,
         "outstanding_shares": 620417577.0,
         "high_52": 600.0,
         "low_52": 373.0,
@@ -252,19 +197,19 @@
                 "pay_date": "Dec 19, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:23",
+        "last_updated": "2026-12-03 12:24:24",
         "status": "Open"
     },
-    "ABG": {
-        "symbol": "ABG",
+    "ACE": {
+        "symbol": "ACE",
         "pe_ratio": null,
-        "market_cap": 6630000000.0,
-        "outstanding_shares": 300000000.0,
-        "high_52": 76.65,
-        "low_52": 14.0,
-        "eps": -0.0,
+        "market_cap": 448171776.0,
+        "outstanding_shares": 344747520.0,
+        "high_52": 1.54,
+        "low_52": 1.1,
+        "eps": -0.31,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:23",
+        "last_updated": "2026-12-03 12:24:24",
         "status": "Open"
     },
     "AAA": {
@@ -276,13 +221,167 @@
         "low_52": 1.61,
         "eps": -0.0017,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:23",
+        "last_updated": "2026-12-03 12:24:24",
         "status": "Suspended"
+    },
+    "ACR": {
+        "symbol": "ACR",
+        "pe_ratio": null,
+        "market_cap": 5096115000.0,
+        "outstanding_shares": 6291500000.0,
+        "high_52": 1.48,
+        "low_52": 0.45,
+        "eps": 0.13,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.02,
+                "ex_date": "Jun 17, 2026",
+                "pay_date": "Jul 8, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:24",
+        "status": "Open"
+    },
+    "AB": {
+        "symbol": "AB",
+        "pe_ratio": null,
+        "market_cap": 4606450000.0,
+        "outstanding_shares": 2545000000.0,
+        "high_52": 2.63,
+        "low_52": 1.42,
+        "eps": 0.01,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:24",
+        "status": "Open"
+    },
+    "ABSP": {
+        "symbol": "ABSP",
+        "pe_ratio": null,
+        "market_cap": 172714616.7,
+        "outstanding_shares": 85927670.0,
+        "high_52": 4.5,
+        "low_52": 1.35,
+        "eps": 0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:24",
+        "status": "Open"
+    },
+    "ABS": {
+        "symbol": "ABS",
+        "pe_ratio": null,
+        "market_cap": 1934673438.65,
+        "outstanding_shares": 899848111.0,
+        "high_52": 4.8,
+        "low_52": 1.75,
+        "eps": -4.88,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:24",
+        "status": "Open"
+    },
+    "AEV": {
+        "symbol": "AEV",
+        "pe_ratio": null,
+        "market_cap": 188795371938.0,
+        "outstanding_shares": 5552805057.0,
+        "high_52": 41.4,
+        "low_52": 25.6,
+        "eps": 3.3,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.43,
+                "ex_date": "Mar 18, 2026",
+                "pay_date": "Mar 27, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 1.1,
+                "ex_date": "Mar 18, 2026",
+                "pay_date": "Mar 27, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:27",
+        "status": "Open"
+    },
+    "ALLDY": {
+        "symbol": "ALLDY",
+        "pe_ratio": null,
+        "market_cap": 800000075.0,
+        "outstanding_shares": 22857145000.0,
+        "high_52": 0.062,
+        "low_52": 0.03,
+        "eps": 0.01,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:27",
+        "status": "Suspended"
+    },
+    "ALI": {
+        "symbol": "ALI",
+        "pe_ratio": null,
+        "market_cap": 181516379651.3,
+        "outstanding_shares": 14292628319.0,
+        "high_52": 23.65,
+        "low_52": 12.42,
+        "eps": 2.7,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.0321,
+                "ex_date": "Oct 28, 2026",
+                "pay_date": "Nov 13, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.3209,
+                "ex_date": "Oct 28, 2026",
+                "pay_date": "Nov 13, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.3194,
+                "ex_date": "Mar 05, 2026",
+                "pay_date": "Mar 19, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.0319,
+                "ex_date": "Mar 05, 2026",
+                "pay_date": "Mar 19, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:27",
+        "status": "Open"
+    },
+    "ALTER": {
+        "symbol": "ALTER",
+        "pe_ratio": null,
+        "market_cap": 2517657907.2,
+        "outstanding_shares": 3933840480.0,
+        "high_52": 0.88,
+        "low_52": 0.58,
+        "eps": -0.01,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.01,
+                "ex_date": "Nov 23, 2026",
+                "pay_date": "Nov 27, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.55,
+                "ex_date": "Dec 16, 2025",
+                "pay_date": "Dec 18, 2025"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:27",
+        "status": "Open"
     },
     "AGI": {
         "symbol": "AGI",
         "pe_ratio": null,
-        "market_cap": 76027208066.25,
+        "market_cap": 75592766877.3,
         "outstanding_shares": 8688823779.0,
         "high_52": 10.32,
         "low_52": 6.4,
@@ -295,7 +394,26 @@
                 "pay_date": "Jan 16, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:25",
+        "last_updated": "2026-12-03 12:24:27",
+        "status": "Open"
+    },
+    "ALHI": {
+        "symbol": "ALHI",
+        "pe_ratio": null,
+        "market_cap": 3442403310.0,
+        "outstanding_shares": 1040001000.0,
+        "high_52": 4.5,
+        "low_52": 3.01,
+        "eps": 0.28,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.04,
+                "ex_date": "Jun 04, 2026",
+                "pay_date": "Jul 1, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:27",
         "status": "Open"
     },
     "ALCO": {
@@ -336,107 +454,27 @@
                 "amount": 7.5,
                 "ex_date": "Feb 10, 2026",
                 "pay_date": "Mar 3, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 7.5,
-                "ex_date": "Nov 12, 2025",
-                "pay_date": "Dec 3, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:25",
+        "last_updated": "2026-12-03 12:24:27",
         "status": "Open"
     },
-    "AEV": {
-        "symbol": "AEV",
+    "ALLHC": {
+        "symbol": "ALLHC",
         "pe_ratio": null,
-        "market_cap": 183797847386.7,
-        "outstanding_shares": 5552805057.0,
-        "high_52": 41.4,
-        "low_52": 25.6,
-        "eps": 3.3,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.43,
-                "ex_date": "Mar 18, 2026",
-                "pay_date": "Mar 27, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 1.1,
-                "ex_date": "Mar 18, 2026",
-                "pay_date": "Mar 27, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:25",
-        "status": "Open"
-    },
-    "ALI": {
-        "symbol": "ALI",
-        "pe_ratio": null,
-        "market_cap": 182373937350.44,
-        "outstanding_shares": 14292628319.0,
-        "high_52": 23.65,
-        "low_52": 12.58,
-        "eps": 2.7,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.0321,
-                "ex_date": "Oct 28, 2026",
-                "pay_date": "Nov 13, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.3209,
-                "ex_date": "Oct 28, 2026",
-                "pay_date": "Nov 13, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.3194,
-                "ex_date": "Mar 05, 2026",
-                "pay_date": "Mar 19, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.0319,
-                "ex_date": "Mar 05, 2026",
-                "pay_date": "Mar 19, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:25",
-        "status": "Open"
-    },
-    "ALLDY": {
-        "symbol": "ALLDY",
-        "pe_ratio": null,
-        "market_cap": 800000075.0,
-        "outstanding_shares": 22857145000.0,
-        "high_52": 0.062,
-        "low_52": 0.03,
-        "eps": 0.01,
+        "market_cap": 6049528307.52,
+        "outstanding_shares": 6301591987.0,
+        "high_52": 1.56,
+        "low_52": 0.93,
+        "eps": 0.03,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:25",
-        "status": "Suspended"
-    },
-    "ANI": {
-        "symbol": "ANI",
-        "pe_ratio": null,
-        "market_cap": 491734506.24,
-        "outstanding_shares": 1024446888.0,
-        "high_52": 0.59,
-        "low_52": 0.44,
-        "eps": -0.25,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:26",
-        "status": "Suspended"
+        "last_updated": "2026-12-03 12:24:27",
+        "status": "Open"
     },
     "ANS": {
         "symbol": "ANS",
         "pe_ratio": null,
-        "market_cap": 31450000000.0,
+        "market_cap": 31400000000.0,
         "outstanding_shares": 2500000000.0,
         "high_52": 17.5,
         "low_52": 12.0,
@@ -455,69 +493,25 @@
                 "pay_date": "Apr 8, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:26",
+        "last_updated": "2026-12-03 12:24:27",
         "status": "Open"
     },
-    "ALLHC": {
-        "symbol": "ALLHC",
+    "ANI": {
+        "symbol": "ANI",
         "pe_ratio": null,
-        "market_cap": 6301591987.0,
-        "outstanding_shares": 6301591987.0,
-        "high_52": 1.56,
-        "low_52": 0.93,
-        "eps": 0.03,
+        "market_cap": 491734506.24,
+        "outstanding_shares": 1024446888.0,
+        "high_52": 0.59,
+        "low_52": 0.44,
+        "eps": -0.25,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:25",
-        "status": "Open"
-    },
-    "ALHI": {
-        "symbol": "ALHI",
-        "pe_ratio": null,
-        "market_cap": 3442403310.0,
-        "outstanding_shares": 1040001000.0,
-        "high_52": 4.5,
-        "low_52": 3.01,
-        "eps": 0.28,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.04,
-                "ex_date": "Jun 04, 2026",
-                "pay_date": "Jul 1, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:25",
-        "status": "Open"
-    },
-    "ALTER": {
-        "symbol": "ALTER",
-        "pe_ratio": null,
-        "market_cap": 2517657907.2,
-        "outstanding_shares": 3933840480.0,
-        "high_52": 0.88,
-        "low_52": 0.58,
-        "eps": -0.01,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.01,
-                "ex_date": "Nov 23, 2026",
-                "pay_date": "Nov 27, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.55,
-                "ex_date": "Dec 16, 2025",
-                "pay_date": "Dec 18, 2025"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:26",
-        "status": "Open"
+        "last_updated": "2026-12-03 12:24:27",
+        "status": "Suspended"
     },
     "AP": {
         "symbol": "AP",
         "pe_ratio": null,
-        "market_cap": 300844417317.25,
+        "market_cap": 300484124601.9,
         "outstanding_shares": 7205854307.0,
         "high_52": 48.0,
         "low_52": 39.45,
@@ -536,7 +530,7 @@
                 "pay_date": "Mar 27, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:28",
+        "last_updated": "2026-12-03 12:24:29",
         "status": "Open"
     },
     "APC": {
@@ -548,7 +542,31 @@
         "low_52": 0.085,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:28",
+        "last_updated": "2026-12-03 12:24:29",
+        "status": "Open"
+    },
+    "APO": {
+        "symbol": "APO",
+        "pe_ratio": null,
+        "market_cap": 2192410852.74,
+        "outstanding_shares": 3003302538.0,
+        "high_52": 1.92,
+        "low_52": 0.55,
+        "eps": -0.04,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:29",
+        "status": "Open"
+    },
+    "ARA": {
+        "symbol": "ARA",
+        "pe_ratio": null,
+        "market_cap": 400034451.85,
+        "outstanding_shares": 1951387570.0,
+        "high_52": 0.445,
+        "low_52": 0.205,
+        "eps": 0.05,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:29",
         "status": "Open"
     },
     "APL": {
@@ -560,13 +578,38 @@
         "low_52": 0.0046,
         "eps": -0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:28",
+        "last_updated": "2026-12-03 12:24:29",
+        "status": "Open"
+    },
+    "APX": {
+        "symbol": "APX",
+        "pe_ratio": null,
+        "market_cap": 101888239352.76,
+        "outstanding_shares": 6227887491.0,
+        "high_52": 19.2,
+        "low_52": 10.5,
+        "eps": 1.35,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.36918,
+                "ex_date": "Apr 14, 2026",
+                "pay_date": "Apr 27, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.24612,
+                "ex_date": "Apr 14, 2026",
+                "pay_date": "Apr 27, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:29",
         "status": "Open"
     },
     "APVI": {
         "symbol": "APVI",
         "pe_ratio": null,
-        "market_cap": 1122000000.0,
+        "market_cap": 1026000000.0,
         "outstanding_shares": 100000000.0,
         "high_52": 12.58,
         "low_52": 8.34,
@@ -579,31 +622,62 @@
                 "pay_date": "Jun 8, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:28",
+        "last_updated": "2026-12-03 12:24:29",
         "status": "Open"
     },
-    "APO": {
-        "symbol": "APO",
+    "AR": {
+        "symbol": "AR",
         "pe_ratio": null,
-        "market_cap": 2162377827.36,
-        "outstanding_shares": 3003302538.0,
-        "high_52": 1.92,
-        "low_52": 0.55,
-        "eps": -0.04,
+        "market_cap": 916755087.32,
+        "outstanding_shares": 199294584200.0,
+        "high_52": 0.0,
+        "low_52": 0.0,
+        "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:28",
-        "status": "Open"
+        "last_updated": "2026-12-03 12:24:29",
+        "status": "Suspended"
     },
-    "ARA": {
-        "symbol": "ARA",
+    "AREIT": {
+        "symbol": "AREIT",
         "pe_ratio": null,
-        "market_cap": 419548327.55,
-        "outstanding_shares": 1951387570.0,
-        "high_52": 0.445,
-        "low_52": 0.215,
-        "eps": 0.05,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:28",
+        "market_cap": 136345920430.4,
+        "outstanding_shares": 4156887818.0,
+        "high_52": 44.9,
+        "low_52": 32.8,
+        "eps": 2.75,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.679,
+                "ex_date": "Nov 25, 2026",
+                "pay_date": "Dec 11, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.63,
+                "ex_date": "Aug 24, 2026",
+                "pay_date": "Sep 9, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.62,
+                "ex_date": "May 26, 2026",
+                "pay_date": "Jun 11, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.62,
+                "ex_date": "Mar 04, 2026",
+                "pay_date": "Mar 19, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.62,
+                "ex_date": "Nov 25, 2025",
+                "pay_date": "Dec 12, 2025"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:29",
         "status": "Open"
     },
     "ASLAG": {
@@ -682,105 +756,13 @@
                 "pay_date": "Dec 12, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:28",
+        "last_updated": "2026-12-03 12:24:29",
         "status": "Open"
-    },
-    "AREIT": {
-        "symbol": "AREIT",
-        "pe_ratio": null,
-        "market_cap": 141542030202.9,
-        "outstanding_shares": 4156887818.0,
-        "high_52": 44.9,
-        "low_52": 33.85,
-        "eps": 2.75,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.679,
-                "ex_date": "Nov 25, 2026",
-                "pay_date": "Dec 11, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.63,
-                "ex_date": "Aug 24, 2026",
-                "pay_date": "Sep 9, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.62,
-                "ex_date": "May 26, 2026",
-                "pay_date": "Jun 11, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.62,
-                "ex_date": "Mar 04, 2026",
-                "pay_date": "Mar 19, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.62,
-                "ex_date": "Nov 25, 2025",
-                "pay_date": "Dec 12, 2025"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:28",
-        "status": "Open"
-    },
-    "APX": {
-        "symbol": "APX",
-        "pe_ratio": null,
-        "market_cap": 102137354852.4,
-        "outstanding_shares": 6227887491.0,
-        "high_52": 19.2,
-        "low_52": 10.5,
-        "eps": 1.35,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.36918,
-                "ex_date": "Apr 14, 2026",
-                "pay_date": "Apr 27, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.24612,
-                "ex_date": "Apr 14, 2026",
-                "pay_date": "Apr 27, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:28",
-        "status": "Open"
-    },
-    "AR": {
-        "symbol": "AR",
-        "pe_ratio": null,
-        "market_cap": 916755087.32,
-        "outstanding_shares": 199294584200.0,
-        "high_52": 0.0,
-        "low_52": 0.0,
-        "eps": 0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:28",
-        "status": "Suspended"
-    },
-    "ATI": {
-        "symbol": "ATI",
-        "pe_ratio": null,
-        "market_cap": null,
-        "outstanding_shares": null,
-        "high_52": null,
-        "low_52": null,
-        "eps": null,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:30",
-        "status": ""
     },
     "AT": {
         "symbol": "AT",
         "pe_ratio": null,
-        "market_cap": 49477505558.6,
+        "market_cap": 48053692449.0,
         "outstanding_shares": 3559532774.0,
         "high_52": 24.0,
         "low_52": 5.27,
@@ -793,13 +775,37 @@
                 "pay_date": "Dec 10, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:30",
+        "last_updated": "2026-12-03 12:24:31",
+        "status": "Open"
+    },
+    "ATI": {
+        "symbol": "ATI",
+        "pe_ratio": null,
+        "market_cap": null,
+        "outstanding_shares": null,
+        "high_52": null,
+        "low_52": null,
+        "eps": null,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:31",
+        "status": ""
+    },
+    "BALAI": {
+        "symbol": "BALAI",
+        "pe_ratio": null,
+        "market_cap": 418601400.0,
+        "outstanding_shares": 1495005000.0,
+        "high_52": 0.395,
+        "low_52": 0.215,
+        "eps": 0.05,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:31",
         "status": "Open"
     },
     "AUB": {
         "symbol": "AUB",
         "pe_ratio": null,
-        "market_cap": 62241075472.5,
+        "market_cap": 61658702836.5,
         "outstanding_shares": 1455931590.0,
         "high_52": 57.8,
         "low_52": 38.0,
@@ -824,13 +830,13 @@
                 "pay_date": "Jul 30, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:30",
+        "last_updated": "2026-12-03 12:24:31",
         "status": "Open"
     },
     "AXLM": {
         "symbol": "AXLM",
         "pe_ratio": null,
-        "market_cap": 10445615125.0,
+        "market_cap": 10255694850.0,
         "outstanding_shares": 3798405500.0,
         "high_52": 3.24,
         "low_52": 1.88,
@@ -843,7 +849,7 @@
                 "pay_date": "May 21, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:30",
+        "last_updated": "2026-12-03 12:24:31",
         "status": "Open"
     },
     "ATN": {
@@ -855,68 +861,13 @@
         "low_52": 0.34,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:30",
-        "status": "Open"
-    },
-    "BALAI": {
-        "symbol": "BALAI",
-        "pe_ratio": null,
-        "market_cap": 433551450.0,
-        "outstanding_shares": 1495005000.0,
-        "high_52": 0.395,
-        "low_52": 0.215,
-        "eps": 0.05,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:30",
-        "status": "Open"
-    },
-    "BC": {
-        "symbol": "BC",
-        "pe_ratio": null,
-        "market_cap": 3693847166.64,
-        "outstanding_shares": 715861854.0,
-        "high_52": 7.79,
-        "low_52": 4.38,
-        "eps": 1.06,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.28,
-                "ex_date": "Apr 15, 2026",
-                "pay_date": "May 13, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.28,
-                "ex_date": "Apr 15, 2026",
-                "pay_date": "May 13, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.15,
-                "ex_date": "Apr 15, 2026",
-                "pay_date": "May 13, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:31",
-        "status": "Open"
-    },
-    "BCOR": {
-        "symbol": "BCOR",
-        "pe_ratio": null,
-        "market_cap": 40373910444.9,
-        "outstanding_shares": 4341280693.0,
-        "high_52": 9.71,
-        "low_52": 6.0,
-        "eps": -0.02,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:31",
+        "last_updated": "2026-12-03 12:24:31",
         "status": "Open"
     },
     "BDO": {
         "symbol": "BDO",
         "pe_ratio": null,
-        "market_cap": 654762911098.8,
+        "market_cap": 659565573038.4,
         "outstanding_shares": 5336291044.0,
         "high_52": 144.6,
         "low_52": 109.2,
@@ -953,13 +904,44 @@
                 "pay_date": "Dec 29, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:31",
+        "last_updated": "2026-12-03 12:24:31",
+        "status": "Open"
+    },
+    "BC": {
+        "symbol": "BC",
+        "pe_ratio": null,
+        "market_cap": 3615102362.7,
+        "outstanding_shares": 715861854.0,
+        "high_52": 7.79,
+        "low_52": 4.38,
+        "eps": 1.06,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.28,
+                "ex_date": "Apr 15, 2026",
+                "pay_date": "May 13, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.28,
+                "ex_date": "Apr 15, 2026",
+                "pay_date": "May 13, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.15,
+                "ex_date": "Apr 15, 2026",
+                "pay_date": "May 13, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:31",
         "status": "Open"
     },
     "BEL": {
         "symbol": "BEL",
         "pe_ratio": null,
-        "market_cap": 10589216797.79,
+        "market_cap": 10886110726.7,
         "outstanding_shares": 9896464297.0,
         "high_52": 1.49,
         "low_52": 1.01,
@@ -972,19 +954,19 @@
                 "pay_date": "Mar 27, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:31",
+        "last_updated": "2026-12-03 12:24:31",
         "status": "Open"
     },
-    "BH": {
-        "symbol": "BH",
+    "BCOR": {
+        "symbol": "BCOR",
         "pe_ratio": null,
-        "market_cap": 343491069.0,
-        "outstanding_shares": 499987.0,
-        "high_52": 980.0,
-        "low_52": 680.0,
-        "eps": 0.46,
+        "market_cap": 40373910444.9,
+        "outstanding_shares": 4341280693.0,
+        "high_52": 9.71,
+        "low_52": 6.0,
+        "eps": -0.02,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:32",
+        "last_updated": "2026-12-03 12:24:31",
         "status": "Open"
     },
     "BHI": {
@@ -996,19 +978,19 @@
         "low_52": 0.022,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:32",
+        "last_updated": "2026-12-03 12:24:33",
         "status": "Open"
     },
-    "BLOOM": {
-        "symbol": "BLOOM",
+    "BH": {
+        "symbol": "BH",
         "pe_ratio": null,
-        "market_cap": 19139173439.64,
-        "outstanding_shares": 11529622554.0,
-        "high_52": 3.08,
-        "low_52": 1.6,
-        "eps": -0.25,
+        "market_cap": 343491069.0,
+        "outstanding_shares": 499987.0,
+        "high_52": 980.0,
+        "low_52": 680.0,
+        "eps": 0.46,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:32",
+        "last_updated": "2026-12-03 12:24:33",
         "status": "Open"
     },
     "BKR": {
@@ -1027,25 +1009,13 @@
                 "pay_date": "TBA"
             }
         ],
-        "last_updated": "2026-12-02 07:45:32",
+        "last_updated": "2026-12-03 12:24:33",
         "status": "Open"
-    },
-    "BMM": {
-        "symbol": "BMM",
-        "pe_ratio": null,
-        "market_cap": 312000000.0,
-        "outstanding_shares": 6000000.0,
-        "high_52": 52.0,
-        "low_52": 52.0,
-        "eps": -5.66,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:32",
-        "status": "Suspended"
     },
     "BNCOM": {
         "symbol": "BNCOM",
         "pe_ratio": null,
-        "market_cap": 13328632240.0,
+        "market_cap": 12907728064.0,
         "outstanding_shares": 1403013920.0,
         "high_52": 11.94,
         "low_52": 8.01,
@@ -1064,13 +1034,37 @@
                 "pay_date": "Jul 15, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:33",
+        "last_updated": "2026-12-03 12:24:33",
         "status": "Open"
+    },
+    "BLOOM": {
+        "symbol": "BLOOM",
+        "pe_ratio": null,
+        "market_cap": 18793284763.02,
+        "outstanding_shares": 11529622554.0,
+        "high_52": 3.08,
+        "low_52": 1.6,
+        "eps": -0.25,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:33",
+        "status": "Open"
+    },
+    "BMM": {
+        "symbol": "BMM",
+        "pe_ratio": null,
+        "market_cap": 312000000.0,
+        "outstanding_shares": 6000000.0,
+        "high_52": 52.0,
+        "low_52": 52.0,
+        "eps": -5.66,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:33",
+        "status": "Suspended"
     },
     "BPI": {
         "symbol": "BPI",
         "pe_ratio": null,
-        "market_cap": 537580821459.5,
+        "market_cap": 529636277300.0,
         "outstanding_shares": 5296362773.0,
         "high_52": 125.5,
         "low_52": 87.0,
@@ -1095,13 +1089,13 @@
                 "pay_date": "Dec 18, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:33",
+        "last_updated": "2026-12-03 12:24:33",
         "status": "Open"
     },
     "BRN": {
         "symbol": "BRN",
         "pe_ratio": null,
-        "market_cap": 1761350360.0,
+        "market_cap": 1829974400.0,
         "outstanding_shares": 2287468000.0,
         "high_52": 1.07,
         "low_52": 0.61,
@@ -1118,6 +1112,12 @@
                 "amount": 2.1875,
                 "ex_date": "Feb 08, 2027",
                 "pay_date": "Feb 23, 2027"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.025,
+                "ex_date": "Dec 17, 2026",
+                "pay_date": "Dec 29, 2026"
             },
             {
                 "type": "Cash",
@@ -1192,7 +1192,7 @@
                 "pay_date": "Feb 23, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:33",
+        "last_updated": "2026-12-03 12:24:33",
         "status": "Open"
     },
     "BSC": {
@@ -1204,19 +1204,38 @@
         "low_52": 0.101,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:33",
+        "last_updated": "2026-12-03 12:24:33",
         "status": "Open"
     },
     "C": {
         "symbol": "C",
         "pe_ratio": null,
-        "market_cap": 2024544067.35,
+        "market_cap": 1979048695.05,
         "outstanding_shares": 2274768615.0,
         "high_52": 1.19,
         "low_52": 0.59,
         "eps": 0.02,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:33",
+        "last_updated": "2026-12-03 12:24:33",
+        "status": "Open"
+    },
+    "CAT": {
+        "symbol": "CAT",
+        "pe_ratio": null,
+        "market_cap": 2029608108.4,
+        "outstanding_shares": 238496840.0,
+        "high_52": 10.66,
+        "low_52": 8.51,
+        "eps": 0.51,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.4192,
+                "ex_date": "Mar 13, 2026",
+                "pay_date": "Mar 31, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:35",
         "status": "Open"
     },
     "CA": {
@@ -1235,32 +1254,13 @@
                 "pay_date": "Apr 27, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:34",
-        "status": "Open"
-    },
-    "CAT": {
-        "symbol": "CAT",
-        "pe_ratio": null,
-        "market_cap": 2031993076.8,
-        "outstanding_shares": 238496840.0,
-        "high_52": 10.66,
-        "low_52": 8.51,
-        "eps": 0.51,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.4192,
-                "ex_date": "Mar 13, 2026",
-                "pay_date": "Mar 31, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:34",
+        "last_updated": "2026-12-03 12:24:35",
         "status": "Open"
     },
     "CBC": {
         "symbol": "CBC",
         "pe_ratio": null,
-        "market_cap": 134567150600.0,
+        "market_cap": 137258493612.0,
         "outstanding_shares": 2691343012.0,
         "high_52": 71.0,
         "low_52": 47.1,
@@ -1279,7 +1279,19 @@
                 "pay_date": "May 14, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:34",
+        "last_updated": "2026-12-03 12:24:35",
+        "status": "Open"
+    },
+    "CEI": {
+        "symbol": "CEI",
+        "pe_ratio": null,
+        "market_cap": 1301519995.65,
+        "outstanding_shares": 14959999950.0,
+        "high_52": 0.094,
+        "low_52": 0.071,
+        "eps": 0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:35",
         "status": "Open"
     },
     "CDC": {
@@ -1298,31 +1310,19 @@
                 "pay_date": "Sep 11, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:34",
+        "last_updated": "2026-12-03 12:24:35",
         "status": "Open"
     },
     "CEB": {
         "symbol": "CEB",
         "pe_ratio": null,
-        "market_cap": 12231024367.65,
+        "market_cap": 12176122013.88,
         "outstanding_shares": 610026153.0,
         "high_52": 38.0,
         "low_52": 18.1,
         "eps": 19.05,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:34",
-        "status": "Open"
-    },
-    "CEI": {
-        "symbol": "CEI",
-        "pe_ratio": null,
-        "market_cap": 1316479995.6,
-        "outstanding_shares": 14959999950.0,
-        "high_52": 0.094,
-        "low_52": 0.071,
-        "eps": 0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:35",
+        "last_updated": "2026-12-03 12:24:35",
         "status": "Open"
     },
     "CEU": {
@@ -1341,19 +1341,19 @@
                 "pay_date": "Jul 23, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:35",
+        "last_updated": "2026-12-03 12:24:35",
         "status": "Open"
     },
     "CHP": {
         "symbol": "CHP",
         "pe_ratio": null,
-        "market_cap": 12544980759.39,
+        "market_cap": 12410088493.16,
         "outstanding_shares": 13489226623.0,
         "high_52": 1.46,
         "low_52": 0.7,
         "eps": -0.3,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:35",
+        "last_updated": "2026-12-03 12:24:35",
         "status": "Open"
     },
     "CIC": {
@@ -1372,13 +1372,13 @@
                 "pay_date": "Apr 22, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:35",
+        "last_updated": "2026-12-03 12:24:35",
         "status": "Open"
     },
     "CLI": {
         "symbol": "CLI",
         "pe_ratio": null,
-        "market_cap": 6272014655.27,
+        "market_cap": 6237362640.6,
         "outstanding_shares": 3465201467.0,
         "high_52": 2.56,
         "low_52": 1.75,
@@ -1487,13 +1487,13 @@
                 "pay_date": "Jan 12, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:35",
+        "last_updated": "2026-12-03 12:24:36",
         "status": "Open"
     },
     "CNPF": {
         "symbol": "CNPF",
         "pe_ratio": null,
-        "market_cap": 100600144098.0,
+        "market_cap": 95818094994.75,
         "outstanding_shares": 3542258595.0,
         "high_52": 41.3,
         "low_52": 24.85,
@@ -1512,7 +1512,26 @@
                 "pay_date": "Mar 25, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:36",
+        "last_updated": "2026-12-03 12:24:37",
+        "status": "Open"
+    },
+    "CNVRG": {
+        "symbol": "CNVRG",
+        "pe_ratio": null,
+        "market_cap": 55777756818.41,
+        "outstanding_shares": 7141838261.0,
+        "high_52": 16.24,
+        "low_52": 7.75,
+        "eps": 1.63,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.49,
+                "ex_date": "Mar 19, 2026",
+                "pay_date": "Apr 1, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:37",
         "status": "Open"
     },
     "COAL": {
@@ -1524,52 +1543,8 @@
         "low_52": 0.022,
         "eps": 0.04,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:36",
+        "last_updated": "2026-12-03 12:24:37",
         "status": "Suspended"
-    },
-    "CNVRG": {
-        "symbol": "CNVRG",
-        "pe_ratio": null,
-        "market_cap": 56634777409.73,
-        "outstanding_shares": 7141838261.0,
-        "high_52": 16.24,
-        "low_52": 7.76,
-        "eps": 1.63,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.49,
-                "ex_date": "Mar 19, 2026",
-                "pay_date": "Apr 1, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:36",
-        "status": "Open"
-    },
-    "COSCO": {
-        "symbol": "COSCO",
-        "pe_ratio": null,
-        "market_cap": 52226510675.52,
-        "outstanding_shares": 7029140064.0,
-        "high_52": 8.86,
-        "low_52": 6.6,
-        "eps": 1.37,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.133,
-                "ex_date": "Aug 19, 2026",
-                "pay_date": "Sep 14, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.265,
-                "ex_date": "Apr 16, 2026",
-                "pay_date": "May 11, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:36",
-        "status": "Open"
     },
     "COL": {
         "symbol": "COL",
@@ -1599,13 +1574,50 @@
                 "pay_date": "Jun 4, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:36",
+        "last_updated": "2026-12-03 12:24:37",
+        "status": "Open"
+    },
+    "COSCO": {
+        "symbol": "COSCO",
+        "pe_ratio": null,
+        "market_cap": 52226510675.52,
+        "outstanding_shares": 7029140064.0,
+        "high_52": 8.86,
+        "low_52": 6.6,
+        "eps": 1.37,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.133,
+                "ex_date": "Aug 19, 2026",
+                "pay_date": "Sep 14, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.265,
+                "ex_date": "Apr 16, 2026",
+                "pay_date": "May 11, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:37",
+        "status": "Open"
+    },
+    "CPM": {
+        "symbol": "CPM",
+        "pe_ratio": null,
+        "market_cap": 5076594810.0,
+        "outstanding_shares": 2820330450.0,
+        "high_52": 2.45,
+        "low_52": 1.61,
+        "eps": -0.12,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:38",
         "status": "Open"
     },
     "CPG": {
         "symbol": "CPG",
         "pe_ratio": null,
-        "market_cap": 7887728469.2,
+        "market_cap": 7771732462.3,
         "outstanding_shares": 11599600690.0,
         "high_52": 0.81,
         "low_52": 0.57,
@@ -1642,13 +1654,13 @@
                 "pay_date": "Feb 23, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:37",
+        "last_updated": "2026-12-03 12:24:38",
         "status": "Open"
     },
     "CREC": {
         "symbol": "CREC",
         "pe_ratio": null,
-        "market_cap": 49330361091.18,
+        "market_cap": 49665182546.55,
         "outstanding_shares": 11160715179.0,
         "high_52": 5.02,
         "low_52": 3.96,
@@ -1661,25 +1673,13 @@
                 "pay_date": "Aug 12, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:37",
-        "status": "Open"
-    },
-    "CPM": {
-        "symbol": "CPM",
-        "pe_ratio": null,
-        "market_cap": 5076594810.0,
-        "outstanding_shares": 2820330450.0,
-        "high_52": 2.45,
-        "low_52": 1.61,
-        "eps": -0.12,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:37",
+        "last_updated": "2026-12-03 12:24:38",
         "status": "Open"
     },
     "CREIT": {
         "symbol": "CREIT",
         "pe_ratio": null,
-        "market_cap": 18785452991.48,
+        "market_cap": 18392725751.24,
         "outstanding_shares": 6545454004.0,
         "high_52": 3.7,
         "low_52": 2.65,
@@ -1716,13 +1716,13 @@
                 "pay_date": "Jan 12, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:37",
+        "last_updated": "2026-12-03 12:24:38",
         "status": "Open"
     },
     "CROWN": {
         "symbol": "CROWN",
         "pe_ratio": null,
-        "market_cap": 1105256590.0,
+        "market_cap": 1123575760.0,
         "outstanding_shares": 610639000.0,
         "high_52": 1.98,
         "low_52": 1.6,
@@ -1741,37 +1741,25 @@
                 "pay_date": "Apr 15, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:37",
+        "last_updated": "2026-12-03 12:24:38",
         "status": "Open"
     },
     "CSB": {
         "symbol": "CSB",
         "pe_ratio": null,
-        "market_cap": 2378473200.0,
+        "market_cap": 2086380000.0,
         "outstanding_shares": 173865000.0,
         "high_52": 19.5,
-        "low_52": 12.42,
+        "low_52": 12.0,
         "eps": 0.61,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:38",
+        "last_updated": "2026-12-03 12:24:39",
         "status": "Open"
-    },
-    "CYBR": {
-        "symbol": "CYBR",
-        "pe_ratio": null,
-        "market_cap": 2246270021.49,
-        "outstanding_shares": 6806878853.0,
-        "high_52": 0.33,
-        "low_52": 0.33,
-        "eps": -0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:39",
-        "status": "Suspended"
     },
     "CTS": {
         "symbol": "CTS",
         "pe_ratio": null,
-        "market_cap": 2062500000.0,
+        "market_cap": 2096875000.0,
         "outstanding_shares": 6875000000.0,
         "high_52": 0.41,
         "low_52": 0.285,
@@ -1790,13 +1778,13 @@
                 "pay_date": "Jun 18, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:39",
+        "last_updated": "2026-12-03 12:24:40",
         "status": "Open"
     },
     "DD": {
         "symbol": "DD",
         "pe_ratio": null,
-        "market_cap": 33404168404.04,
+        "market_cap": 33505700830.8,
         "outstanding_shares": 2538310669.0,
         "high_52": 13.2,
         "low_52": 8.61,
@@ -1827,13 +1815,25 @@
                 "pay_date": "Jan 14, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:39",
+        "last_updated": "2026-12-03 12:24:40",
         "status": "Open"
+    },
+    "CYBR": {
+        "symbol": "CYBR",
+        "pe_ratio": null,
+        "market_cap": 2246270021.49,
+        "outstanding_shares": 6806878853.0,
+        "high_52": 0.33,
+        "low_52": 0.33,
+        "eps": -0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:40",
+        "status": "Suspended"
     },
     "DDMPR": {
         "symbol": "DDMPR",
         "pe_ratio": null,
-        "market_cap": 18005740060.06,
+        "market_cap": 18184014714.12,
         "outstanding_shares": 17827465406.0,
         "high_52": 1.11,
         "low_52": 1.0,
@@ -1864,32 +1864,44 @@
                 "pay_date": "Feb 26, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:39",
-        "status": "Open"
-    },
-    "DELM": {
-        "symbol": "DELM",
-        "pe_ratio": null,
-        "market_cap": 6415068079.2,
-        "outstanding_shares": 1943960024.0,
-        "high_52": 5.95,
-        "low_52": 3.0,
-        "eps": 2.49,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:39",
+        "last_updated": "2026-12-03 12:24:40",
         "status": "Open"
     },
     "DHI": {
         "symbol": "DHI",
         "pe_ratio": null,
-        "market_cap": 23614230407.04,
+        "market_cap": 16542936136.8,
         "outstanding_shares": 2162475312.0,
         "high_52": 15.86,
         "low_52": 1.15,
         "eps": 0.06,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:39",
+        "last_updated": "2026-12-03 12:24:40",
         "status": "Suspended"
+    },
+    "DELM": {
+        "symbol": "DELM",
+        "pe_ratio": null,
+        "market_cap": 5831880072.0,
+        "outstanding_shares": 1943960024.0,
+        "high_52": 5.95,
+        "low_52": 3.0,
+        "eps": 2.49,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:40",
+        "status": "Open"
+    },
+    "DITO": {
+        "symbol": "DITO",
+        "pe_ratio": null,
+        "market_cap": 10099595000.0,
+        "outstanding_shares": 21488500000.0,
+        "high_52": 1.09,
+        "low_52": 0.47,
+        "eps": -0.63,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:40",
+        "status": "Open"
     },
     "DFNN": {
         "symbol": "DFNN",
@@ -1900,19 +1912,7 @@
         "low_52": 0.6,
         "eps": -1.74,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:39",
-        "status": "Open"
-    },
-    "DITO": {
-        "symbol": "DITO",
-        "pe_ratio": null,
-        "market_cap": 10314480000.0,
-        "outstanding_shares": 21488500000.0,
-        "high_52": 1.09,
-        "low_52": 0.475,
-        "eps": -0.63,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:40",
+        "last_updated": "2026-12-03 12:24:40",
         "status": "Open"
     },
     "DIZ": {
@@ -1924,13 +1924,25 @@
         "low_52": 2.8,
         "eps": -0.03,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:40",
+        "last_updated": "2026-12-03 12:24:40",
         "status": "Open"
+    },
+    "DNA": {
+        "symbol": "DNA",
+        "pe_ratio": null,
+        "market_cap": null,
+        "outstanding_shares": null,
+        "high_52": null,
+        "low_52": null,
+        "eps": null,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:42",
+        "status": "Active"
     },
     "DMC": {
         "symbol": "DMC",
         "pe_ratio": null,
-        "market_cap": 82320314000.0,
+        "market_cap": 81125341700.0,
         "outstanding_shares": 13277470000.0,
         "high_52": 11.16,
         "low_52": 6.0,
@@ -1943,28 +1955,16 @@
                 "pay_date": "Jun 5, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:40",
+        "last_updated": "2026-12-03 12:24:42",
         "status": "Open"
-    },
-    "DNA": {
-        "symbol": "DNA",
-        "pe_ratio": null,
-        "market_cap": null,
-        "outstanding_shares": null,
-        "high_52": null,
-        "low_52": null,
-        "eps": null,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:41",
-        "status": "Active"
     },
     "DMW": {
         "symbol": "DMW",
         "pe_ratio": null,
-        "market_cap": 15790768065.0,
+        "market_cap": 15281388450.0,
         "outstanding_shares": 3395864100.0,
         "high_52": 6.3,
-        "low_52": 4.6,
+        "low_52": 4.5,
         "eps": 0.55,
         "div_history": [
             {
@@ -1974,25 +1974,13 @@
                 "pay_date": "Apr 28, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:41",
-        "status": "Open"
-    },
-    "DWC": {
-        "symbol": "DWC",
-        "pe_ratio": null,
-        "market_cap": 854000000.0,
-        "outstanding_shares": 854000000.0,
-        "high_52": 1.21,
-        "low_52": 0.7,
-        "eps": -0.74,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:41",
+        "last_updated": "2026-12-03 12:24:42",
         "status": "Open"
     },
     "DNL": {
         "symbol": "DNL",
         "pe_ratio": null,
-        "market_cap": 24357145745.9,
+        "market_cap": 24428574325.8,
         "outstanding_shares": 7142857990.0,
         "high_52": 4.55,
         "low_52": 3.25,
@@ -2011,19 +1999,7 @@
                 "pay_date": "Jul 8, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:41",
-        "status": "Open"
-    },
-    "ECP": {
-        "symbol": "ECP",
-        "pe_ratio": null,
-        "market_cap": 348000000.0,
-        "outstanding_shares": 150000000.0,
-        "high_52": 3.3,
-        "low_52": 2.25,
-        "eps": -0.11,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:41",
+        "last_updated": "2026-12-03 12:24:42",
         "status": "Open"
     },
     "ECVC": {
@@ -2035,13 +2011,37 @@
         "low_52": 0.245,
         "eps": -0.01,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:41",
+        "last_updated": "2026-12-03 12:24:42",
+        "status": "Open"
+    },
+    "DWC": {
+        "symbol": "DWC",
+        "pe_ratio": null,
+        "market_cap": 768600000.0,
+        "outstanding_shares": 854000000.0,
+        "high_52": 1.21,
+        "low_52": 0.7,
+        "eps": -0.74,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:42",
+        "status": "Open"
+    },
+    "ECP": {
+        "symbol": "ECP",
+        "pe_ratio": null,
+        "market_cap": 348000000.0,
+        "outstanding_shares": 150000000.0,
+        "high_52": 3.3,
+        "low_52": 2.25,
+        "eps": -0.11,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:42",
         "status": "Open"
     },
     "EEI": {
         "symbol": "EEI",
         "pe_ratio": null,
-        "market_cap": 1761678524.5,
+        "market_cap": 1813492598.75,
         "outstanding_shares": 1036281485.0,
         "high_52": 2.85,
         "low_52": 1.7,
@@ -2120,19 +2120,7 @@
                 "pay_date": "N/A"
             }
         ],
-        "last_updated": "2026-12-02 07:45:41",
-        "status": "Open"
-    },
-    "EGRN": {
-        "symbol": "EGRN",
-        "pe_ratio": null,
-        "market_cap": 625000000.0,
-        "outstanding_shares": 25000000000.0,
-        "high_52": 0.06,
-        "low_52": 0.02,
-        "eps": 0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:42",
+        "last_updated": "2026-12-03 12:24:42",
         "status": "Open"
     },
     "EG": {
@@ -2144,8 +2132,20 @@
         "low_52": 0.0092,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:42",
+        "last_updated": "2026-12-03 12:24:42",
         "status": "Suspended"
+    },
+    "EGRN": {
+        "symbol": "EGRN",
+        "pe_ratio": null,
+        "market_cap": 600000000.0,
+        "outstanding_shares": 25000000000.0,
+        "high_52": 0.06,
+        "low_52": 0.02,
+        "eps": 0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:42",
+        "status": "Open"
     },
     "ELI": {
         "symbol": "ELI",
@@ -2156,13 +2156,13 @@
         "low_52": 0.095,
         "eps": 0.05,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:43",
+        "last_updated": "2026-12-03 12:24:44",
         "status": "Open"
     },
     "EMI": {
         "symbol": "EMI",
         "pe_ratio": null,
-        "market_cap": 237832115693.8,
+        "market_cap": 237517106269.04,
         "outstanding_shares": 15750471238.0,
         "high_52": 16.34,
         "low_52": 14.78,
@@ -2175,44 +2175,25 @@
                 "pay_date": "Jan 29, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:43",
+        "last_updated": "2026-12-03 12:24:44",
         "status": "Open"
     },
     "ENEX": {
         "symbol": "ENEX",
         "pe_ratio": null,
-        "market_cap": 700000002.8,
+        "market_cap": 702500002.81,
         "outstanding_shares": 250000001.0,
         "high_52": 4.59,
         "low_52": 2.8,
         "eps": -0.52,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:43",
-        "status": "Open"
-    },
-    "EURO": {
-        "symbol": "EURO",
-        "pe_ratio": null,
-        "market_cap": 4770083026.4,
-        "outstanding_shares": 4112140540.0,
-        "high_52": 1.59,
-        "low_52": 0.9,
-        "eps": 0.1,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.075,
-                "ex_date": "Nov 12, 2026",
-                "pay_date": "Dec 4, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:43",
+        "last_updated": "2026-12-03 12:24:44",
         "status": "Open"
     },
     "EW": {
         "symbol": "EW",
         "pe_ratio": null,
-        "market_cap": 30894753614.88,
+        "market_cap": 31018085964.64,
         "outstanding_shares": 3083308744.0,
         "high_52": 14.3,
         "low_52": 9.25,
@@ -2225,25 +2206,13 @@
                 "pay_date": "May 29, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:43",
-        "status": "Open"
-    },
-    "FAF": {
-        "symbol": "FAF",
-        "pe_ratio": null,
-        "market_cap": 596600000.0,
-        "outstanding_shares": 1193200000.0,
-        "high_52": 0.66,
-        "low_52": 0.36,
-        "eps": -0.56,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:43",
+        "last_updated": "2026-12-03 12:24:44",
         "status": "Open"
     },
     "FB": {
         "symbol": "FB",
         "pe_ratio": null,
-        "market_cap": 257937456928.5,
+        "market_cap": 255573768892.5,
         "outstanding_shares": 5909220090.0,
         "high_52": 56.15,
         "low_52": 42.05,
@@ -2298,26 +2267,50 @@
                 "pay_date": "Dec 10, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:44",
+        "last_updated": "2026-12-03 12:24:44",
+        "status": "Open"
+    },
+    "EURO": {
+        "symbol": "EURO",
+        "pe_ratio": null,
+        "market_cap": 4770083026.4,
+        "outstanding_shares": 4112140540.0,
+        "high_52": 1.59,
+        "low_52": 0.9,
+        "eps": 0.1,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.075,
+                "ex_date": "Nov 12, 2026",
+                "pay_date": "Dec 4, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:44",
         "status": "Open"
     },
     "FCG": {
         "symbol": "FCG",
         "pe_ratio": null,
-        "market_cap": 4374764238.4,
+        "market_cap": 4320079685.42,
         "outstanding_shares": 5468455298.0,
         "high_52": 0.8,
         "low_52": 0.5,
         "eps": 0.12,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.0184,
-                "ex_date": "Nov 18, 2025",
-                "pay_date": "Dec 3, 2025"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:44",
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:44",
+        "status": "Open"
+    },
+    "FAF": {
+        "symbol": "FAF",
+        "pe_ratio": null,
+        "market_cap": 596600000.0,
+        "outstanding_shares": 1193200000.0,
+        "high_52": 0.66,
+        "low_52": 0.36,
+        "eps": -0.56,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:44",
         "status": "Open"
     },
     "FDC": {
@@ -2384,7 +2377,7 @@
                 "pay_date": "Feb 8, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:44",
+        "last_updated": "2026-12-03 12:24:44",
         "status": "Open"
     },
     "FERRO": {
@@ -2396,7 +2389,7 @@
         "low_52": 2.3,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:44",
+        "last_updated": "2026-12-03 12:24:44",
         "status": "Open"
     },
     "FEU": {
@@ -2405,7 +2398,7 @@
         "market_cap": 17801264620.0,
         "outstanding_shares": 24055763.0,
         "high_52": 859.5,
-        "low_52": 740.0,
+        "low_52": 730.0,
         "eps": 80.43,
         "div_history": [
             {
@@ -2421,7 +2414,32 @@
                 "pay_date": "Mar 24, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:45",
+        "last_updated": "2026-12-03 12:24:46",
+        "status": "Open"
+    },
+    "FGEN": {
+        "symbol": "FGEN",
+        "pe_ratio": null,
+        "market_cap": 65529605701.1,
+        "outstanding_shares": 3596575505.0,
+        "high_52": 31.85,
+        "low_52": 15.3,
+        "eps": 0.1,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.4,
+                "ex_date": "Jun 10, 2026",
+                "pay_date": "Jun 30, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.4,
+                "ex_date": "Dec 12, 2025",
+                "pay_date": "Dec 22, 2025"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:46",
         "status": "Open"
     },
     "FFI": {
@@ -2433,13 +2451,57 @@
         "low_52": 7.5,
         "eps": 0.02,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:45",
+        "last_updated": "2026-12-03 12:24:46",
+        "status": "Open"
+    },
+    "FJP": {
+        "symbol": "FJP",
+        "pe_ratio": null,
+        "market_cap": 705190384.38,
+        "outstanding_shares": 292610118.0,
+        "high_52": 2.98,
+        "low_52": 2.21,
+        "eps": 0.6,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.11,
+                "ex_date": "Aug 25, 2026",
+                "pay_date": "Sep 16, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.1,
+                "ex_date": "Apr 08, 2026",
+                "pay_date": "Apr 24, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:46",
+        "status": "Open"
+    },
+    "FLI": {
+        "symbol": "FLI",
+        "pe_ratio": null,
+        "market_cap": 14997118869.02,
+        "outstanding_shares": 22383759506.0,
+        "high_52": 0.86,
+        "low_52": 0.67,
+        "eps": 0.19,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.05,
+                "ex_date": "May 13, 2026",
+                "pay_date": "May 22, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:46",
         "status": "Open"
     },
     "FILRT": {
         "symbol": "FILRT",
         "pe_ratio": null,
-        "market_cap": 17535521723.9,
+        "market_cap": 17274770471.5,
         "outstanding_shares": 6518781310.0,
         "high_52": 3.13,
         "low_52": 2.6,
@@ -2476,76 +2538,7 @@
                 "pay_date": "Dec 5, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:45",
-        "status": "Open"
-    },
-    "FGEN": {
-        "symbol": "FGEN",
-        "pe_ratio": null,
-        "market_cap": 66320852312.2,
-        "outstanding_shares": 3596575505.0,
-        "high_52": 31.85,
-        "low_52": 15.3,
-        "eps": 0.1,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.4,
-                "ex_date": "Jun 10, 2026",
-                "pay_date": "Jun 30, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.4,
-                "ex_date": "Dec 12, 2025",
-                "pay_date": "Dec 22, 2025"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:45",
-        "status": "Open"
-    },
-    "FJP": {
-        "symbol": "FJP",
-        "pe_ratio": null,
-        "market_cap": 705190384.38,
-        "outstanding_shares": 292610118.0,
-        "high_52": 2.98,
-        "low_52": 2.21,
-        "eps": 0.6,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.11,
-                "ex_date": "Aug 25, 2026",
-                "pay_date": "Sep 16, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.1,
-                "ex_date": "Apr 08, 2026",
-                "pay_date": "Apr 24, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:45",
-        "status": "Open"
-    },
-    "FLI": {
-        "symbol": "FLI",
-        "pe_ratio": null,
-        "market_cap": 15444794059.14,
-        "outstanding_shares": 22383759506.0,
-        "high_52": 0.86,
-        "low_52": 0.67,
-        "eps": 0.19,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.05,
-                "ex_date": "May 13, 2026",
-                "pay_date": "May 22, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:46",
+        "last_updated": "2026-12-03 12:24:46",
         "status": "Open"
     },
     "FMETF": {
@@ -2557,13 +2550,25 @@
         "low_52": 90.9,
         "eps": -4.75,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:46",
+        "last_updated": "2026-12-03 12:24:46",
+        "status": "Open"
+    },
+    "FOOD": {
+        "symbol": "FOOD",
+        "pe_ratio": null,
+        "market_cap": 1249856231.5,
+        "outstanding_shares": 2499712463.0,
+        "high_52": 0.76,
+        "low_52": 0.26,
+        "eps": 0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:46",
         "status": "Open"
     },
     "FNI": {
         "symbol": "FNI",
         "pe_ratio": null,
-        "market_cap": 7103485462.44,
+        "market_cap": 7461214946.16,
         "outstanding_shares": 5110421196.0,
         "high_52": 2.63,
         "low_52": 1.04,
@@ -2576,19 +2581,7 @@
                 "pay_date": "Aug 25, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:46",
-        "status": "Open"
-    },
-    "FOOD": {
-        "symbol": "FOOD",
-        "pe_ratio": null,
-        "market_cap": 1249856231.5,
-        "outstanding_shares": 2499712463.0,
-        "high_52": 0.76,
-        "low_52": 0.26,
-        "eps": 0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:46",
+        "last_updated": "2026-12-03 12:24:46",
         "status": "Open"
     },
     "FPH": {
@@ -2619,7 +2612,7 @@
                 "pay_date": "Dec 15, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:46",
+        "last_updated": "2026-12-03 12:24:46",
         "status": "Open"
     },
     "FPI": {
@@ -2631,7 +2624,19 @@
         "low_52": 0.231,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:47",
+        "last_updated": "2026-12-03 12:24:48",
+        "status": "Open"
+    },
+    "FYN": {
+        "symbol": "FYN",
+        "pe_ratio": null,
+        "market_cap": 501177080.7,
+        "outstanding_shares": 172819683.0,
+        "high_52": 2.9,
+        "low_52": 2.9,
+        "eps": 0.07,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:48",
         "status": "Open"
     },
     "FRUIT": {
@@ -2650,49 +2655,37 @@
                 "pay_date": "Dec 23, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:47",
-        "status": "Open"
-    },
-    "FYN": {
-        "symbol": "FYN",
-        "pe_ratio": null,
-        "market_cap": 501177080.7,
-        "outstanding_shares": 172819683.0,
-        "high_52": 2.9,
-        "low_52": 2.9,
-        "eps": 0.07,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:47",
+        "last_updated": "2026-12-03 12:24:48",
         "status": "Open"
     },
     "GEO": {
         "symbol": "GEO",
         "pe_ratio": null,
-        "market_cap": 269500000.0,
+        "market_cap": 259000000.0,
         "outstanding_shares": 3500000000.0,
         "high_52": 0.13,
         "low_52": 0.068,
         "eps": -0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:47",
+        "last_updated": "2026-12-03 12:24:48",
         "status": "Open"
     },
     "GERI": {
         "symbol": "GERI",
         "pe_ratio": null,
-        "market_cap": 6921180000.0,
+        "market_cap": 6811320000.0,
         "outstanding_shares": 10986000000.0,
         "high_52": 0.8,
         "low_52": 0.55,
         "eps": 0.18,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:47",
+        "last_updated": "2026-12-03 12:24:48",
         "status": "Open"
     },
     "GLO": {
         "symbol": "GLO",
         "pe_ratio": null,
-        "market_cap": 185851572590.0,
+        "market_cap": 182958941110.0,
         "outstanding_shares": 144631574.0,
         "high_52": 1964.0,
         "low_52": 1250.0,
@@ -2753,16 +2746,16 @@
                 "pay_date": "Dec 5, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:48",
+        "last_updated": "2026-12-03 12:24:48",
         "status": "Open"
     },
     "GMA7": {
         "symbol": "GMA7",
         "pe_ratio": null,
-        "market_cap": 9051021480.0,
+        "market_cap": 7974320040.0,
         "outstanding_shares": 3364692000.0,
         "high_52": 6.25,
-        "low_52": 2.65,
+        "low_52": 2.37,
         "eps": 0.45,
         "div_history": [
             {
@@ -2772,19 +2765,7 @@
                 "pay_date": "May 15, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:48",
-        "status": "Open"
-    },
-    "GMAP": {
-        "symbol": "GMAP",
-        "pe_ratio": null,
-        "market_cap": 937851050.22,
-        "outstanding_shares": 363508159.0,
-        "high_52": 6.25,
-        "low_52": 2.58,
-        "eps": 265.15,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:48",
+        "last_updated": "2026-12-03 12:24:48",
         "status": "Open"
     },
     "GPH": {
@@ -2796,7 +2777,19 @@
         "low_52": 4.98,
         "eps": 0.16,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:48",
+        "last_updated": "2026-12-03 12:24:48",
+        "status": "Open"
+    },
+    "GMAP": {
+        "symbol": "GMAP",
+        "pe_ratio": null,
+        "market_cap": 854244173.65,
+        "outstanding_shares": 363508159.0,
+        "high_52": 6.25,
+        "low_52": 2.35,
+        "eps": 265.15,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:48",
         "status": "Open"
     },
     "GREEN": {
@@ -2808,13 +2801,13 @@
         "low_52": 0.1,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:48",
+        "last_updated": "2026-12-03 12:24:49",
         "status": "Open"
     },
     "GSMI": {
         "symbol": "GSMI",
         "pe_ratio": null,
-        "market_cap": 59040800814.2,
+        "market_cap": 57838223882.0,
         "outstanding_shares": 286327841.0,
         "high_52": 305.0,
         "low_52": 199.0,
@@ -2875,13 +2868,44 @@
                 "pay_date": "Dec 5, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:49",
+        "last_updated": "2026-12-03 12:24:50",
         "status": "Open"
+    },
+    "HI": {
+        "symbol": "HI",
+        "pe_ratio": null,
+        "market_cap": 7243659993.9,
+        "outstanding_shares": 1469302230.0,
+        "high_52": 6.0,
+        "low_52": 4.15,
+        "eps": 1.46,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.25,
+                "ex_date": "Aug 28, 2026",
+                "pay_date": "Sep 14, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:50",
+        "status": "Open"
+    },
+    "HOUSE": {
+        "symbol": "HOUSE",
+        "pe_ratio": null,
+        "market_cap": null,
+        "outstanding_shares": null,
+        "high_52": null,
+        "low_52": null,
+        "eps": null,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:50",
+        "status": "Active"
     },
     "GTCAP": {
         "symbol": "GTCAP",
         "pe_ratio": null,
-        "market_cap": 92572372410.0,
+        "market_cap": 96447494976.0,
         "outstanding_shares": 215284587.0,
         "high_52": 713.0,
         "low_52": 404.0,
@@ -2912,38 +2936,7 @@
                 "pay_date": "Apr 22, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:49",
-        "status": "Open"
-    },
-    "HOUSE": {
-        "symbol": "HOUSE",
-        "pe_ratio": null,
-        "market_cap": null,
-        "outstanding_shares": null,
-        "high_52": null,
-        "low_52": null,
-        "eps": null,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:49",
-        "status": "Active"
-    },
-    "HI": {
-        "symbol": "HI",
-        "pe_ratio": null,
-        "market_cap": 7243659993.9,
-        "outstanding_shares": 1469302230.0,
-        "high_52": 6.0,
-        "low_52": 4.15,
-        "eps": 1.46,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.25,
-                "ex_date": "Aug 28, 2026",
-                "pay_date": "Sep 14, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:49",
+        "last_updated": "2026-12-03 12:24:50",
         "status": "Open"
     },
     "HOME": {
@@ -2955,13 +2948,13 @@
         "low_52": 0.221,
         "eps": 0.11,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:49",
+        "last_updated": "2026-12-03 12:24:50",
         "status": "Suspended"
     },
     "HTI": {
         "symbol": "HTI",
         "pe_ratio": null,
-        "market_cap": 3475000000.0,
+        "market_cap": 3300000000.0,
         "outstanding_shares": 2500000000.0,
         "high_52": 1.5,
         "low_52": 0.99,
@@ -2980,7 +2973,7 @@
                 "pay_date": "Dec 10, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:50",
+        "last_updated": "2026-12-03 12:24:50",
         "status": "Open"
     },
     "HVN": {
@@ -2992,7 +2985,7 @@
         "low_52": 400.0,
         "eps": 2.21,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:50",
+        "last_updated": "2026-12-03 12:24:50",
         "status": "Suspended"
     },
     "I": {
@@ -3004,16 +2997,16 @@
         "low_52": 0.199,
         "eps": -0.59,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:50",
+        "last_updated": "2026-12-03 12:24:50",
         "status": "Suspended"
     },
     "ICT": {
         "symbol": "ICT",
         "pe_ratio": null,
-        "market_cap": 1532260848200.0,
+        "market_cap": 1536293113590.0,
         "outstanding_shares": 2016132695.0,
         "high_52": 1049.0,
-        "low_52": 545.0,
+        "low_52": 549.5,
         "eps": 0.51,
         "div_history": [
             {
@@ -3023,43 +3016,31 @@
                 "pay_date": "Mar 27, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:50",
+        "last_updated": "2026-12-03 12:24:50",
         "status": "Open"
     },
     "IDC": {
         "symbol": "IDC",
         "pe_ratio": null,
-        "market_cap": 434402468.4,
+        "market_cap": 456122591.82,
         "outstanding_shares": 724004114.0,
         "high_52": 0.99,
         "low_52": 0.53,
         "eps": 0.35,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:50",
+        "last_updated": "2026-12-03 12:24:51",
         "status": "Open"
     },
     "IMI": {
         "symbol": "IMI",
         "pe_ratio": null,
-        "market_cap": 12414090798.9,
+        "market_cap": 14460858457.5,
         "outstanding_shares": 2224747455.0,
         "high_52": 8.8,
         "low_52": 2.52,
         "eps": 0.01,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:51",
-        "status": "Open"
-    },
-    "IMP": {
-        "symbol": "IMP",
-        "pe_ratio": null,
-        "market_cap": 711225000.0,
-        "outstanding_shares": 652500000.0,
-        "high_52": 1.25,
-        "low_52": 0.66,
-        "eps": 0.05,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:51",
+        "last_updated": "2026-12-03 12:24:52",
         "status": "Open"
     },
     "INFRA": {
@@ -3071,25 +3052,25 @@
         "low_52": 0.315,
         "eps": -0.07,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:51",
+        "last_updated": "2026-12-03 12:24:52",
         "status": "Suspended"
     },
-    "IPM": {
-        "symbol": "IPM",
+    "IMP": {
+        "symbol": "IMP",
         "pe_ratio": null,
-        "market_cap": 1324800000.0,
-        "outstanding_shares": 690000000.0,
-        "high_52": 2.79,
-        "low_52": 1.39,
-        "eps": -0.11,
+        "market_cap": 711225000.0,
+        "outstanding_shares": 652500000.0,
+        "high_52": 1.25,
+        "low_52": 0.66,
+        "eps": 0.05,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:52",
+        "last_updated": "2026-12-03 12:24:52",
         "status": "Open"
     },
     "ION": {
         "symbol": "ION",
         "pe_ratio": null,
-        "market_cap": 1607291504.64,
+        "market_cap": 1691004603.84,
         "outstanding_shares": 837130992.0,
         "high_52": 4.35,
         "low_52": 0.98,
@@ -3102,7 +3083,19 @@
                 "pay_date": "Jun 25, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:52",
+        "last_updated": "2026-12-03 12:24:52",
+        "status": "Open"
+    },
+    "IPM": {
+        "symbol": "IPM",
+        "pe_ratio": null,
+        "market_cap": 1324800000.0,
+        "outstanding_shares": 690000000.0,
+        "high_52": 2.79,
+        "low_52": 1.39,
+        "eps": -0.11,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:52",
         "status": "Open"
     },
     "IPO": {
@@ -3111,7 +3104,7 @@
         "market_cap": 6516202349.28,
         "outstanding_shares": 1044263197.0,
         "high_52": 7.79,
-        "low_52": 5.85,
+        "low_52": 5.87,
         "eps": 0.9,
         "div_history": [
             {
@@ -3121,7 +3114,7 @@
                 "pay_date": "May 29, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:52",
+        "last_updated": "2026-12-03 12:24:52",
         "status": "Open"
     },
     "IS": {
@@ -3133,25 +3126,25 @@
         "low_52": 0.093,
         "eps": -0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:52",
+        "last_updated": "2026-12-03 12:24:52",
         "status": "Open"
     },
     "JAS": {
         "symbol": "JAS",
         "pe_ratio": null,
-        "market_cap": 525124103.7,
+        "market_cap": 537627058.55,
         "outstanding_shares": 250059097.0,
         "high_52": 2.17,
         "low_52": 1.5,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:52",
+        "last_updated": "2026-12-03 12:24:52",
         "status": "Open"
     },
     "JFC": {
         "symbol": "JFC",
         "pe_ratio": null,
-        "market_cap": 164855064732.4,
+        "market_cap": 168105096600.0,
         "outstanding_shares": 1120700644.0,
         "high_52": 221.8,
         "low_52": 119.7,
@@ -3200,13 +3193,13 @@
                 "pay_date": "Dec 16, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:52",
+        "last_updated": "2026-12-03 12:24:53",
         "status": "Open"
     },
     "JGS": {
         "symbol": "JGS",
         "pe_ratio": null,
-        "market_cap": 127405463166.52,
+        "market_cap": 127255043493.36,
         "outstanding_shares": 7520983658.0,
         "high_52": 31.5,
         "low_52": 16.1,
@@ -3219,7 +3212,7 @@
                 "pay_date": "Jun 10, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:53",
+        "last_updated": "2026-12-03 12:24:53",
         "status": "Open"
     },
     "JOH": {
@@ -3231,13 +3224,49 @@
         "low_52": 2.8,
         "eps": 0.43,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:53",
+        "last_updated": "2026-12-03 12:24:54",
+        "status": "Open"
+    },
+    "KPH": {
+        "symbol": "KPH",
+        "pe_ratio": null,
+        "market_cap": null,
+        "outstanding_shares": null,
+        "high_52": null,
+        "low_52": null,
+        "eps": null,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:54",
+        "status": "Active"
+    },
+    "LAND": {
+        "symbol": "LAND",
+        "pe_ratio": null,
+        "market_cap": null,
+        "outstanding_shares": null,
+        "high_52": null,
+        "low_52": null,
+        "eps": null,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:55",
+        "status": "Active"
+    },
+    "KEP": {
+        "symbol": "KEP",
+        "pe_ratio": null,
+        "market_cap": 734572250.0,
+        "outstanding_shares": 293828900.0,
+        "high_52": 3.93,
+        "low_52": 1.93,
+        "eps": 0.03,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:54",
         "status": "Open"
     },
     "KEEPR": {
         "symbol": "KEEPR",
         "pe_ratio": null,
-        "market_cap": 22778737991.41,
+        "market_cap": 22923825494.54,
         "outstanding_shares": 14508750313.0,
         "high_52": 2.52,
         "low_52": 1.56,
@@ -3250,44 +3279,8 @@
                 "pay_date": "May 7, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:54",
+        "last_updated": "2026-12-03 12:24:54",
         "status": "Open"
-    },
-    "KEP": {
-        "symbol": "KEP",
-        "pe_ratio": null,
-        "market_cap": 734572250.0,
-        "outstanding_shares": 293828900.0,
-        "high_52": 3.93,
-        "low_52": 1.93,
-        "eps": 0.03,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:54",
-        "status": "Open"
-    },
-    "LAND": {
-        "symbol": "LAND",
-        "pe_ratio": null,
-        "market_cap": null,
-        "outstanding_shares": null,
-        "high_52": null,
-        "low_52": null,
-        "eps": null,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:54",
-        "status": "Active"
-    },
-    "KPH": {
-        "symbol": "KPH",
-        "pe_ratio": null,
-        "market_cap": null,
-        "outstanding_shares": null,
-        "high_52": null,
-        "low_52": null,
-        "eps": null,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:54",
-        "status": "Active"
     },
     "KPPI": {
         "symbol": "KPPI",
@@ -3298,31 +3291,31 @@
         "low_52": 1.04,
         "eps": 0.11,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:54",
+        "last_updated": "2026-12-03 12:24:54",
         "status": "Open"
     },
     "LBC": {
         "symbol": "LBC",
         "pe_ratio": null,
-        "market_cap": 13474428700.95,
+        "market_cap": 12832789239.0,
         "outstanding_shares": 1425865471.0,
         "high_52": 12.98,
         "low_52": 6.0,
         "eps": 0.17,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:54",
+        "last_updated": "2026-12-03 12:24:55",
         "status": "Open"
     },
     "LC": {
         "symbol": "LC",
         "pe_ratio": null,
-        "market_cap": 8482271138.75,
+        "market_cap": 8522094007.94,
         "outstanding_shares": 39822869196.0,
         "high_52": 0.27,
         "low_52": 0.17,
         "eps": 0.02,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:55",
+        "last_updated": "2026-12-03 12:24:55",
         "status": "Open"
     },
     "LFM": {
@@ -3341,7 +3334,7 @@
                 "pay_date": "Feb 10, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:55",
+        "last_updated": "2026-12-03 12:24:55",
         "status": "Open"
     },
     "LMG": {
@@ -3353,19 +3346,7 @@
         "low_52": 0.245,
         "eps": 0.01,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:55",
-        "status": "Open"
-    },
-    "LODE": {
-        "symbol": "LODE",
-        "pe_ratio": null,
-        "market_cap": 1350000000.0,
-        "outstanding_shares": 3000000000.0,
-        "high_52": 0.59,
-        "low_52": 0.285,
-        "eps": -0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:55",
+        "last_updated": "2026-12-03 12:24:55",
         "status": "Open"
     },
     "LOTO": {
@@ -3377,25 +3358,49 @@
         "low_52": 1.45,
         "eps": 0.07,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:56",
+        "last_updated": "2026-12-03 12:24:56",
+        "status": "Open"
+    },
+    "LODE": {
+        "symbol": "LODE",
+        "pe_ratio": null,
+        "market_cap": 1365000000.0,
+        "outstanding_shares": 3000000000.0,
+        "high_52": 0.59,
+        "low_52": 0.285,
+        "eps": -0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:56",
         "status": "Open"
     },
     "LPC": {
         "symbol": "LPC",
         "pe_ratio": null,
-        "market_cap": 475000000.0,
+        "market_cap": 450000000.0,
         "outstanding_shares": 25000000000.0,
         "high_52": 0.044,
         "low_52": 0.017,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:56",
+        "last_updated": "2026-12-03 12:24:56",
+        "status": "Open"
+    },
+    "LSC": {
+        "symbol": "LSC",
+        "pe_ratio": null,
+        "market_cap": 643613099.35,
+        "outstanding_shares": 990173999.0,
+        "high_52": 0.75,
+        "low_52": 0.51,
+        "eps": -0.61,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:57",
         "status": "Open"
     },
     "LPZ": {
         "symbol": "LPZ",
         "pe_ratio": null,
-        "market_cap": 18619956473.32,
+        "market_cap": 18665150542.43,
         "outstanding_shares": 4519406911.0,
         "high_52": 6.85,
         "low_52": 3.56,
@@ -3408,25 +3413,13 @@
                 "pay_date": "Jul 9, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:56",
-        "status": "Open"
-    },
-    "LSC": {
-        "symbol": "LSC",
-        "pe_ratio": null,
-        "market_cap": 643613099.35,
-        "outstanding_shares": 990173999.0,
-        "high_52": 0.75,
-        "low_52": 0.51,
-        "eps": -0.61,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:56",
+        "last_updated": "2026-12-03 12:24:57",
         "status": "Open"
     },
     "LTG": {
         "symbol": "LTG",
         "pe_ratio": null,
-        "market_cap": 167298672223.94,
+        "market_cap": 167731527779.5,
         "outstanding_shares": 10821388889.0,
         "high_52": 16.2,
         "low_52": 13.8,
@@ -3469,7 +3462,7 @@
                 "pay_date": "Dec 16, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:56",
+        "last_updated": "2026-12-03 12:24:57",
         "status": "Open"
     },
     "MA": {
@@ -3481,13 +3474,13 @@
         "low_52": 0.0069,
         "eps": -0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:57",
+        "last_updated": "2026-12-03 12:24:57",
         "status": "Open"
     },
     "MAC": {
         "symbol": "MAC",
         "pe_ratio": null,
-        "market_cap": 6221252882.67,
+        "market_cap": 6202343299.44,
         "outstanding_shares": 1890958323.0,
         "high_52": 5.15,
         "low_52": 3.0,
@@ -3506,7 +3499,7 @@
                 "pay_date": "N/A"
             }
         ],
-        "last_updated": "2026-12-02 07:45:57",
+        "last_updated": "2026-12-03 12:24:57",
         "status": "Open"
     },
     "MACAY": {
@@ -3518,44 +3511,25 @@
         "low_52": 5.1,
         "eps": 0.59,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:57",
+        "last_updated": "2026-12-03 12:24:57",
         "status": "Open"
     },
     "MAH": {
         "symbol": "MAH",
         "pe_ratio": null,
-        "market_cap": 146938775.52,
+        "market_cap": 107142857.15,
         "outstanding_shares": 306122449.0,
         "high_52": 4.0,
-        "low_52": 0.37,
+        "low_52": 0.35,
         "eps": -0.01,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:57",
-        "status": "Open"
-    },
-    "MARC": {
-        "symbol": "MARC",
-        "pe_ratio": null,
-        "market_cap": 2140522416.55,
-        "outstanding_shares": 3014820305.0,
-        "high_52": 0.94,
-        "low_52": 0.56,
-        "eps": 0.16,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.132677891062565,
-                "ex_date": "Feb 13, 2026",
-                "pay_date": "Mar 10, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:58",
+        "last_updated": "2026-12-03 12:24:57",
         "status": "Open"
     },
     "MAXS": {
         "symbol": "MAXS",
         "pe_ratio": null,
-        "market_cap": 1927731200.64,
+        "market_cap": 1969187785.6,
         "outstanding_shares": 1036414624.0,
         "high_52": 3.0,
         "low_52": 1.84,
@@ -3568,19 +3542,26 @@
                 "pay_date": "May 6, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:58",
+        "last_updated": "2026-12-03 12:24:59",
         "status": "Open"
     },
-    "MB": {
-        "symbol": "MB",
+    "MARC": {
+        "symbol": "MARC",
         "pe_ratio": null,
-        "market_cap": 547649973.38,
-        "outstanding_shares": 3466139072.0,
-        "high_52": 0.21,
-        "low_52": 0.128,
-        "eps": 0.02,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:45:58",
+        "market_cap": 2110374213.5,
+        "outstanding_shares": 3014820305.0,
+        "high_52": 0.94,
+        "low_52": 0.56,
+        "eps": 0.16,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.132677891062565,
+                "ex_date": "Feb 13, 2026",
+                "pay_date": "Mar 10, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:59",
         "status": "Open"
     },
     "MBC": {
@@ -3599,13 +3580,25 @@
                 "pay_date": "Feb 3, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:58",
+        "last_updated": "2026-12-03 12:24:59",
+        "status": "Open"
+    },
+    "MB": {
+        "symbol": "MB",
+        "pe_ratio": null,
+        "market_cap": 485259470.08,
+        "outstanding_shares": 3466139072.0,
+        "high_52": 0.21,
+        "low_52": 0.128,
+        "eps": 0.02,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:24:59",
         "status": "Open"
     },
     "MBT": {
         "symbol": "MBT",
         "pe_ratio": null,
-        "market_cap": 284236663076.0,
+        "market_cap": 278839764410.0,
         "outstanding_shares": 4497415555.0,
         "high_52": 78.25,
         "low_52": 58.5,
@@ -3630,19 +3623,19 @@
                 "pay_date": "Mar 26, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:58",
+        "last_updated": "2026-12-03 12:24:59",
         "status": "Open"
     },
     "MED": {
         "symbol": "MED",
         "pe_ratio": null,
-        "market_cap": 268539857.48,
+        "market_cap": 255902687.72,
         "outstanding_shares": 3159292441.0,
         "high_52": 0.16,
-        "low_52": 0.083,
+        "low_52": 0.081,
         "eps": -0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:45:59",
+        "last_updated": "2026-12-03 12:24:59",
         "status": "Open"
     },
     "MEDIC": {
@@ -3661,13 +3654,32 @@
                 "pay_date": "Sep 21, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:59",
+        "last_updated": "2026-12-03 12:24:59",
+        "status": "Open"
+    },
+    "MEG": {
+        "symbol": "MEG",
+        "pe_ratio": null,
+        "market_cap": 65310403401.44,
+        "outstanding_shares": 32331882872.0,
+        "high_52": 2.38,
+        "low_52": 1.96,
+        "eps": 0.65,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.11733697,
+                "ex_date": "Aug 26, 2026",
+                "pay_date": "Sep 9, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:24:59",
         "status": "Open"
     },
     "MER": {
         "symbol": "MER",
         "pe_ratio": null,
-        "market_cap": 472251761271.0,
+        "market_cap": 500429073996.0,
         "outstanding_shares": 1127092509.0,
         "high_52": 679.5,
         "low_52": 338.2,
@@ -3686,26 +3698,7 @@
                 "pay_date": "Apr 20, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:45:59",
-        "status": "Open"
-    },
-    "MEG": {
-        "symbol": "MEG",
-        "pe_ratio": null,
-        "market_cap": 65957041058.88,
-        "outstanding_shares": 32331882872.0,
-        "high_52": 2.38,
-        "low_52": 1.96,
-        "eps": 0.65,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.11733697,
-                "ex_date": "Aug 26, 2026",
-                "pay_date": "Sep 9, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:45:59",
+        "last_updated": "2026-12-03 12:24:59",
         "status": "Open"
     },
     "MFC": {
@@ -3748,8 +3741,68 @@
                 "pay_date": "Dec 19, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:45:59",
+        "last_updated": "2026-12-03 12:24:59",
         "status": "Open"
+    },
+    "MG": {
+        "symbol": "MG",
+        "pe_ratio": null,
+        "market_cap": 163508238.71,
+        "outstanding_shares": 2369684619.0,
+        "high_52": 0.085,
+        "low_52": 0.056,
+        "eps": -0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:01",
+        "status": "Open"
+    },
+    "MM": {
+        "symbol": "MM",
+        "pe_ratio": null,
+        "market_cap": 3303797468.42,
+        "outstanding_shares": 7594936709.0,
+        "high_52": 0.475,
+        "low_52": 0.365,
+        "eps": 0.01,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:01",
+        "status": "Suspended"
+    },
+    "MHC": {
+        "symbol": "MHC",
+        "pe_ratio": null,
+        "market_cap": 160800000.0,
+        "outstanding_shares": 1200000000.0,
+        "high_52": 0.208,
+        "low_52": 0.084,
+        "eps": -0.01,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:01",
+        "status": "Open"
+    },
+    "MGH": {
+        "symbol": "MGH",
+        "pe_ratio": null,
+        "market_cap": 2750000000.0,
+        "outstanding_shares": 2750000000.0,
+        "high_52": null,
+        "low_52": null,
+        "eps": -0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:01",
+        "status": "Suspended"
+    },
+    "MJC": {
+        "symbol": "MJC",
+        "pe_ratio": null,
+        "market_cap": 1897686925.98,
+        "outstanding_shares": 1494241674.0,
+        "high_52": 1.28,
+        "low_52": 1.27,
+        "eps": 0.01,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:01",
+        "status": "Suspended"
     },
     "MFIN": {
         "symbol": "MFIN",
@@ -3767,68 +3820,8 @@
                 "pay_date": "Sep 24, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:00",
+        "last_updated": "2026-12-03 12:25:01",
         "status": "Open"
-    },
-    "MG": {
-        "symbol": "MG",
-        "pe_ratio": null,
-        "market_cap": 172986977.19,
-        "outstanding_shares": 2369684619.0,
-        "high_52": 0.085,
-        "low_52": 0.056,
-        "eps": -0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:00",
-        "status": "Open"
-    },
-    "MGH": {
-        "symbol": "MGH",
-        "pe_ratio": null,
-        "market_cap": 2750000000.0,
-        "outstanding_shares": 2750000000.0,
-        "high_52": null,
-        "low_52": null,
-        "eps": -0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:00",
-        "status": "Suspended"
-    },
-    "MJC": {
-        "symbol": "MJC",
-        "pe_ratio": null,
-        "market_cap": 1897686925.98,
-        "outstanding_shares": 1494241674.0,
-        "high_52": 1.28,
-        "low_52": 1.27,
-        "eps": 0.01,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:01",
-        "status": "Suspended"
-    },
-    "MHC": {
-        "symbol": "MHC",
-        "pe_ratio": null,
-        "market_cap": 160800000.0,
-        "outstanding_shares": 1200000000.0,
-        "high_52": 0.208,
-        "low_52": 0.084,
-        "eps": -0.01,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:01",
-        "status": "Open"
-    },
-    "MM": {
-        "symbol": "MM",
-        "pe_ratio": null,
-        "market_cap": 3303797468.42,
-        "outstanding_shares": 7594936709.0,
-        "high_52": 0.475,
-        "low_52": 0.365,
-        "eps": 0.01,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:01",
-        "status": "Suspended"
     },
     "MJIC": {
         "symbol": "MJIC",
@@ -3839,13 +3832,13 @@
         "low_52": 1.0,
         "eps": -0.29,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:01",
+        "last_updated": "2026-12-03 12:25:01",
         "status": "Suspended"
     },
     "MONDE": {
         "symbol": "MONDE",
         "pe_ratio": null,
-        "market_cap": 116436602494.08,
+        "market_cap": 118592835873.6,
         "outstanding_shares": 17968611496.0,
         "high_52": 7.45,
         "low_52": 5.65,
@@ -3870,25 +3863,25 @@
                 "pay_date": "Jan 7, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:01",
+        "last_updated": "2026-12-03 12:25:01",
         "status": "Open"
     },
     "MRC": {
         "symbol": "MRC",
         "pe_ratio": null,
-        "market_cap": 854771561.1,
+        "market_cap": 839775568.8,
         "outstanding_shares": 1499599230.0,
         "high_52": 1.01,
         "low_52": 0.49,
         "eps": -0.06,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:01",
+        "last_updated": "2026-12-03 12:25:01",
         "status": "Open"
     },
     "MREIT": {
         "symbol": "MREIT",
         "pe_ratio": null,
-        "market_cap": 83900084848.8,
+        "market_cap": 84281448870.84,
         "outstanding_shares": 6356067034.0,
         "high_52": 14.48,
         "low_52": 13.1,
@@ -3925,13 +3918,13 @@
                 "pay_date": "Dec 19, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:46:01",
+        "last_updated": "2026-12-03 12:25:02",
         "status": "Open"
     },
     "MRSGI": {
         "symbol": "MRSGI",
         "pe_ratio": null,
-        "market_cap": 3426915340.0,
+        "market_cap": 3459244730.0,
         "outstanding_shares": 3232939000.0,
         "high_52": 1.24,
         "low_52": 1.02,
@@ -3944,32 +3937,25 @@
                 "pay_date": "May 6, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:02",
+        "last_updated": "2026-12-03 12:25:03",
         "status": "Open"
     },
-    "MVC": {
-        "symbol": "MVC",
+    "NI": {
+        "symbol": "NI",
         "pe_ratio": null,
-        "market_cap": 3531392185.32,
-        "outstanding_shares": 661309398.0,
-        "high_52": 5.91,
-        "low_52": 4.5,
-        "eps": 0.53,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.1,
-                "ex_date": "May 25, 2026",
-                "pay_date": "Jun 17, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:02",
+        "market_cap": 555500000.0,
+        "outstanding_shares": 1010000000.0,
+        "high_52": 0.68,
+        "low_52": 0.3,
+        "eps": -0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:03",
         "status": "Open"
     },
     "MWC": {
         "symbol": "MWC",
         "pe_ratio": null,
-        "market_cap": 70322584644.0,
+        "market_cap": 71755081738.6,
         "outstanding_shares": 2604540172.0,
         "high_52": 45.3,
         "low_52": 25.85,
@@ -3988,15 +3974,84 @@
                 "pay_date": "Mar 27, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:02",
+        "last_updated": "2026-12-03 12:25:03",
+        "status": "Open"
+    },
+    "MYNLD": {
+        "symbol": "MYNLD",
+        "pe_ratio": null,
+        "market_cap": 112667626792.0,
+        "outstanding_shares": 7402603600.0,
+        "high_52": 24.45,
+        "low_52": 14.8,
+        "eps": 2.57,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 1.14,
+                "ex_date": "Mar 06, 2026",
+                "pay_date": "Mar 18, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:03",
+        "status": "Open"
+    },
+    "MVC": {
+        "symbol": "MVC",
+        "pe_ratio": null,
+        "market_cap": 3623975501.04,
+        "outstanding_shares": 661309398.0,
+        "high_52": 5.91,
+        "low_52": 4.5,
+        "eps": 0.53,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.1,
+                "ex_date": "May 25, 2026",
+                "pay_date": "Jun 17, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:03",
+        "status": "Open"
+    },
+    "NIKL": {
+        "symbol": "NIKL",
+        "pe_ratio": null,
+        "market_cap": 48898249079.94,
+        "outstanding_shares": 13931125094.0,
+        "high_52": 5.73,
+        "low_52": 3.24,
+        "eps": 0.45,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.07,
+                "ex_date": "Dec 02, 2026",
+                "pay_date": "Dec 11, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.14,
+                "ex_date": "Mar 11, 2026",
+                "pay_date": "Mar 25, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 0.07,
+                "ex_date": "Nov 27, 2025",
+                "pay_date": "Dec 15, 2025"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:03",
         "status": "Open"
     },
     "MWIDE": {
         "symbol": "MWIDE",
         "pe_ratio": null,
-        "market_cap": 11303094420.8,
+        "market_cap": 11605855878.5,
         "outstanding_shares": 2018409718.0,
-        "high_52": 5.77,
+        "high_52": 5.84,
         "low_52": 2.66,
         "eps": 0.02,
         "div_history": [
@@ -4145,69 +4200,7 @@
                 "pay_date": "Jan 14, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:03",
-        "status": "Open"
-    },
-    "MYNLD": {
-        "symbol": "MYNLD",
-        "pe_ratio": null,
-        "market_cap": 110298793640.0,
-        "outstanding_shares": 7402603600.0,
-        "high_52": 24.45,
-        "low_52": 14.8,
-        "eps": 2.57,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 1.14,
-                "ex_date": "Mar 06, 2026",
-                "pay_date": "Mar 18, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:03",
-        "status": "Open"
-    },
-    "NI": {
-        "symbol": "NI",
-        "pe_ratio": null,
-        "market_cap": 545400000.0,
-        "outstanding_shares": 1010000000.0,
-        "high_52": 0.68,
-        "low_52": 0.3,
-        "eps": -0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:03",
-        "status": "Open"
-    },
-    "NIKL": {
-        "symbol": "NIKL",
-        "pe_ratio": null,
-        "market_cap": 48898249079.94,
-        "outstanding_shares": 13931125094.0,
-        "high_52": 5.73,
-        "low_52": 3.24,
-        "eps": 0.45,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.07,
-                "ex_date": "Dec 02, 2026",
-                "pay_date": "Dec 11, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.14,
-                "ex_date": "Mar 11, 2026",
-                "pay_date": "Mar 25, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 0.07,
-                "ex_date": "Nov 27, 2025",
-                "pay_date": "Dec 15, 2025"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:03",
+        "last_updated": "2026-12-03 12:25:03",
         "status": "Open"
     },
     "NOW": {
@@ -4219,7 +4212,7 @@
         "low_52": 0.335,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:03",
+        "last_updated": "2026-12-03 12:25:03",
         "status": "Open"
     },
     "NRCP": {
@@ -4238,7 +4231,7 @@
                 "pay_date": "Jun 26, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:03",
+        "last_updated": "2026-12-03 12:25:03",
         "status": "Open"
     },
     "NXGEN": {
@@ -4250,13 +4243,13 @@
         "low_52": null,
         "eps": -0.02,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:03",
+        "last_updated": "2026-12-03 12:25:04",
         "status": "Suspended"
     },
     "OGP": {
         "symbol": "OGP",
         "pe_ratio": null,
-        "market_cap": 63042000000.0,
+        "market_cap": 63270000000.0,
         "outstanding_shares": 2280000000.0,
         "high_52": 40.5,
         "low_52": 26.8,
@@ -4293,7 +4286,43 @@
                 "pay_date": "Dec 17, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:46:04",
+        "last_updated": "2026-12-03 12:25:05",
+        "status": "Open"
+    },
+    "OV": {
+        "symbol": "OV",
+        "pe_ratio": null,
+        "market_cap": 1880314292.51,
+        "outstanding_shares": 191868805358.0,
+        "high_52": 0.012,
+        "low_52": 0.0075,
+        "eps": 0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:05",
+        "status": "Open"
+    },
+    "PA": {
+        "symbol": "PA",
+        "pe_ratio": null,
+        "market_cap": 1575000000.0,
+        "outstanding_shares": 700000000.0,
+        "high_52": 3.39,
+        "low_52": 0.63,
+        "eps": 0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:05",
+        "status": "Open"
+    },
+    "PAL": {
+        "symbol": "PAL",
+        "pe_ratio": null,
+        "market_cap": 106871385422.2,
+        "outstanding_shares": 26852106890.0,
+        "high_52": 4.5,
+        "low_52": 2.07,
+        "eps": 0.36,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:05",
         "status": "Open"
     },
     "OM": {
@@ -4305,7 +4334,7 @@
         "low_52": 0.09,
         "eps": 0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:04",
+        "last_updated": "2026-12-03 12:25:05",
         "status": "Open"
     },
     "OPM": {
@@ -4324,55 +4353,19 @@
                 "pay_date": "Jul 28, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:04",
-        "status": "Open"
-    },
-    "OV": {
-        "symbol": "OV",
-        "pe_ratio": null,
-        "market_cap": 1918688053.58,
-        "outstanding_shares": 191868805358.0,
-        "high_52": 0.012,
-        "low_52": 0.0075,
-        "eps": 0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:05",
+        "last_updated": "2026-12-03 12:25:05",
         "status": "Open"
     },
     "ORE": {
         "symbol": "ORE",
         "pe_ratio": null,
-        "market_cap": 1410465002.45,
+        "market_cap": 1381680002.4,
         "outstanding_shares": 2878500005.0,
         "high_52": 0.67,
         "low_52": 0.365,
         "eps": -0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:05",
-        "status": "Open"
-    },
-    "PA": {
-        "symbol": "PA",
-        "pe_ratio": null,
-        "market_cap": 1680000000.0,
-        "outstanding_shares": 700000000.0,
-        "high_52": 3.39,
-        "low_52": 0.63,
-        "eps": 0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:05",
-        "status": "Open"
-    },
-    "PAL": {
-        "symbol": "PAL",
-        "pe_ratio": null,
-        "market_cap": 106871385422.2,
-        "outstanding_shares": 26852106890.0,
-        "high_52": 4.5,
-        "low_52": 2.07,
-        "eps": 0.36,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:05",
+        "last_updated": "2026-12-03 12:25:05",
         "status": "Open"
     },
     "PAX": {
@@ -4384,7 +4377,7 @@
         "low_52": 1.98,
         "eps": 0.17,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:05",
+        "last_updated": "2026-12-03 12:25:05",
         "status": "Open"
     },
     "PBB": {
@@ -4396,7 +4389,7 @@
         "low_52": 6.5,
         "eps": 2.27,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:06",
+        "last_updated": "2026-12-03 12:25:05",
         "status": "Open"
     },
     "PBC": {
@@ -4408,7 +4401,7 @@
         "low_52": 14.64,
         "eps": 5.3,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:06",
+        "last_updated": "2026-12-03 12:25:06",
         "status": "Open"
     },
     "PCOR": {
@@ -4595,32 +4588,13 @@
                 "pay_date": "Dec 23, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:46:06",
-        "status": "Open"
-    },
-    "PERC": {
-        "symbol": "PERC",
-        "pe_ratio": null,
-        "market_cap": 2701381249.5,
-        "outstanding_shares": 568711842.0,
-        "high_52": 5.39,
-        "low_52": 3.09,
-        "eps": 0.5,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.05,
-                "ex_date": "Dec 11, 2025",
-                "pay_date": "Dec 23, 2025"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:07",
+        "last_updated": "2026-12-03 12:25:07",
         "status": "Open"
     },
     "PGOLD": {
         "symbol": "PGOLD",
         "pe_ratio": null,
-        "market_cap": 116501566526.75,
+        "market_cap": 115781532123.0,
         "outstanding_shares": 2880137615.0,
         "high_52": 49.1,
         "low_52": 35.45,
@@ -4639,7 +4613,7 @@
                 "pay_date": "May 7, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:07",
+        "last_updated": "2026-12-03 12:25:07",
         "status": "Open"
     },
     "PHA": {
@@ -4658,38 +4632,38 @@
                 "pay_date": "TBA"
             }
         ],
-        "last_updated": "2026-12-02 07:46:07",
+        "last_updated": "2026-12-03 12:25:07",
         "status": "Open"
     },
-    "PHC": {
-        "symbol": "PHC",
+    "PERC": {
+        "symbol": "PERC",
         "pe_ratio": null,
-        "market_cap": 1534442531.16,
-        "outstanding_shares": 996391254.0,
-        "high_52": 2.32,
-        "low_52": 1.49,
-        "eps": 0.01,
+        "market_cap": 2610387354.78,
+        "outstanding_shares": 568711842.0,
+        "high_52": 5.39,
+        "low_52": 3.09,
+        "eps": 0.5,
         "div_history": [
             {
                 "type": "Cash",
                 "amount": 0.05,
-                "ex_date": "Mar 19, 2026",
-                "pay_date": "Apr 20, 2026"
+                "ex_date": "Dec 11, 2025",
+                "pay_date": "Dec 23, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:46:07",
+        "last_updated": "2026-12-03 12:25:07",
         "status": "Open"
     },
     "PHES": {
         "symbol": "PHES",
         "pe_ratio": null,
-        "market_cap": 1170895362.3,
+        "market_cap": 1156439864.0,
         "outstanding_shares": 2891099660.0,
         "high_52": 0.49,
         "low_52": 0.27,
         "eps": 0.06,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:07",
+        "last_updated": "2026-12-03 12:25:07",
         "status": "Open"
     },
     "PHN": {
@@ -4708,44 +4682,44 @@
                 "pay_date": "Apr 13, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:08",
+        "last_updated": "2026-12-03 12:25:07",
+        "status": "Open"
+    },
+    "PHC": {
+        "symbol": "PHC",
+        "pe_ratio": null,
+        "market_cap": 1534442531.16,
+        "outstanding_shares": 996391254.0,
+        "high_52": 2.32,
+        "low_52": 1.49,
+        "eps": 0.01,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.05,
+                "ex_date": "Mar 19, 2026",
+                "pay_date": "Apr 20, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:07",
         "status": "Open"
     },
     "PHR": {
         "symbol": "PHR",
         "pe_ratio": null,
-        "market_cap": 2475885789.18,
+        "market_cap": 2184605108.1,
         "outstanding_shares": 7282017027.0,
         "high_52": 0.51,
         "low_52": 0.126,
         "eps": -0.77,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:08",
-        "status": "Open"
-    },
-    "PLUS": {
-        "symbol": "PLUS",
-        "pe_ratio": null,
-        "market_cap": 21362580467.28,
-        "outstanding_shares": 4564653946.0,
-        "high_52": 24.0,
-        "low_52": 4.48,
-        "eps": 2.81,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.83,
-                "ex_date": "Mar 31, 2026",
-                "pay_date": "Apr 15, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:08",
+        "last_updated": "2026-12-03 12:25:07",
         "status": "Open"
     },
     "PIZZA": {
         "symbol": "PIZZA",
         "pe_ratio": null,
-        "market_cap": 8873416138.06,
+        "market_cap": 8806065730.94,
         "outstanding_shares": 1683760178.0,
         "high_52": 7.25,
         "low_52": 4.71,
@@ -4758,13 +4732,32 @@
                 "pay_date": "Aug 6, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:08",
+        "last_updated": "2026-12-03 12:25:07",
+        "status": "Open"
+    },
+    "PLUS": {
+        "symbol": "PLUS",
+        "pe_ratio": null,
+        "market_cap": 20860468533.22,
+        "outstanding_shares": 4564653946.0,
+        "high_52": 23.15,
+        "low_52": 4.48,
+        "eps": 2.81,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.83,
+                "ex_date": "Mar 31, 2026",
+                "pay_date": "Apr 15, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:08",
         "status": "Open"
     },
     "PMPC": {
         "symbol": "PMPC",
         "pe_ratio": null,
-        "market_cap": 580355509.2,
+        "market_cap": 583744446.48,
         "outstanding_shares": 84723432.0,
         "high_52": 11.5,
         "low_52": 6.3,
@@ -4777,7 +4770,7 @@
                 "pay_date": "Jun 25, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:09",
+        "last_updated": "2026-12-03 12:25:09",
         "status": "Open"
     },
     "PNC": {
@@ -4789,15 +4782,46 @@
         "low_52": null,
         "eps": null,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:09",
+        "last_updated": "2026-12-03 12:25:09",
+        "status": "Suspended"
+    },
+    "PORT": {
+        "symbol": "PORT",
+        "pe_ratio": null,
+        "market_cap": 17046478930.0,
+        "outstanding_shares": 2335134100.0,
+        "high_52": 8.0,
+        "low_52": 7.3,
+        "eps": -0.01,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:09",
+        "status": "Suspended"
+    },
+    "PNX": {
+        "symbol": "PNX",
+        "pe_ratio": null,
+        "market_cap": 6016752604.44,
+        "outstanding_shares": 1442866332.0,
+        "high_52": 4.17,
+        "low_52": 4.17,
+        "eps": -2.69,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": null,
+                "ex_date": "",
+                "pay_date": "TBA"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:09",
         "status": "Suspended"
     },
     "PNB": {
         "symbol": "PNB",
         "pe_ratio": null,
-        "market_cap": 130681759402.5,
+        "market_cap": 133275559647.5,
         "outstanding_shares": 1525764850.0,
-        "high_52": 86.0,
+        "high_52": 87.5,
         "low_52": 50.5,
         "eps": 16.55,
         "div_history": [
@@ -4820,25 +4844,32 @@
                 "pay_date": "Mar 27, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:09",
+        "last_updated": "2026-12-03 12:25:09",
         "status": "Open"
     },
-    "PORT": {
-        "symbol": "PORT",
+    "PRC": {
+        "symbol": "PRC",
         "pe_ratio": null,
-        "market_cap": 17046478930.0,
-        "outstanding_shares": 2335134100.0,
-        "high_52": 8.0,
-        "low_52": 7.3,
-        "eps": -0.01,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:09",
-        "status": "Suspended"
+        "market_cap": 2974081488.64,
+        "outstanding_shares": 546706156.0,
+        "high_52": 7.0,
+        "low_52": 5.0,
+        "eps": -0.65,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.08,
+                "ex_date": "Nov 19, 2026",
+                "pay_date": "Dec 15, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:10",
+        "status": "Open"
     },
     "PPC": {
         "symbol": "PPC",
         "pe_ratio": null,
-        "market_cap": 26628533753.04,
+        "market_cap": 29863073163.72,
         "outstanding_shares": 1880546169.0,
         "high_52": 19.0,
         "low_52": 12.54,
@@ -4863,35 +4894,16 @@
                 "pay_date": "Dec 29, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:46:10",
-        "status": "Open"
-    },
-    "PRC": {
-        "symbol": "PRC",
-        "pe_ratio": null,
-        "market_cap": 2974081488.64,
-        "outstanding_shares": 546706156.0,
-        "high_52": 7.0,
-        "low_52": 5.0,
-        "eps": -0.65,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.08,
-                "ex_date": "Nov 19, 2026",
-                "pay_date": "Dec 15, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:10",
+        "last_updated": "2026-12-03 12:25:09",
         "status": "Open"
     },
     "PREIT": {
         "symbol": "PREIT",
         "pe_ratio": null,
-        "market_cap": 2762481960.0,
+        "market_cap": 2630935200.0,
         "outstanding_shares": 3288669000.0,
         "high_52": 1.29,
-        "low_52": 0.75,
+        "low_52": 0.74,
         "eps": -0.71,
         "div_history": [
             {
@@ -4907,19 +4919,7 @@
                 "pay_date": "Jan 14, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:10",
-        "status": "Open"
-    },
-    "PRMX": {
-        "symbol": "PRMX",
-        "pe_ratio": null,
-        "market_cap": 2303331472.0,
-        "outstanding_shares": 2303331472.0,
-        "high_52": 1.3,
-        "low_52": 0.89,
-        "eps": 0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:10",
+        "last_updated": "2026-12-03 12:25:10",
         "status": "Open"
     },
     "PRIM": {
@@ -4931,32 +4931,25 @@
         "low_52": 0.6,
         "eps": 0.02,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:10",
+        "last_updated": "2026-12-03 12:25:10",
         "status": "Open"
     },
-    "PNX": {
-        "symbol": "PNX",
+    "PRMX": {
+        "symbol": "PRMX",
         "pe_ratio": null,
-        "market_cap": 6016752604.44,
-        "outstanding_shares": 1442866332.0,
-        "high_52": 4.17,
-        "low_52": 4.17,
-        "eps": -2.69,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": null,
-                "ex_date": "",
-                "pay_date": "TBA"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:09",
-        "status": "Suspended"
+        "market_cap": 2303331472.0,
+        "outstanding_shares": 2303331472.0,
+        "high_52": 1.3,
+        "low_52": 0.89,
+        "eps": 0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:10",
+        "status": "Open"
     },
     "PSB": {
         "symbol": "PSB",
         "pe_ratio": null,
-        "market_cap": 20766710588.4,
+        "market_cap": 18418983800.4,
         "outstanding_shares": 426859416.0,
         "high_52": 58.95,
         "low_52": 41.05,
@@ -4987,32 +4980,7 @@
                 "pay_date": "Feb 16, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:11",
-        "status": "Open"
-    },
-    "PSE": {
-        "symbol": "PSE",
-        "pe_ratio": null,
-        "market_cap": 16224553383.0,
-        "outstanding_shares": 82358139.0,
-        "high_52": 220.0,
-        "low_52": 195.0,
-        "eps": 14.11,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 5.5,
-                "ex_date": "Sep 30, 2026",
-                "pay_date": "Oct 12, 2026"
-            },
-            {
-                "type": "Cash",
-                "amount": 5.5,
-                "ex_date": "May 07, 2026",
-                "pay_date": "May 15, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:11",
+        "last_updated": "2026-12-03 12:25:11",
         "status": "Open"
     },
     "PTC": {
@@ -5024,7 +4992,38 @@
         "low_52": 85.85,
         "eps": 0.27,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:11",
+        "last_updated": "2026-12-03 12:25:12",
+        "status": "Open"
+    },
+    "PXP": {
+        "symbol": "PXP",
+        "pe_ratio": null,
+        "market_cap": 5760487806.23,
+        "outstanding_shares": 2390243903.0,
+        "high_52": 4.28,
+        "low_52": 2.17,
+        "eps": -0.03,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:12",
+        "status": "Open"
+    },
+    "RCB": {
+        "symbol": "RCB",
+        "pe_ratio": null,
+        "market_cap": 47132571604.4,
+        "outstanding_shares": 2419536530.0,
+        "high_52": 26.85,
+        "low_52": 19.48,
+        "eps": 4.06,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.81,
+                "ex_date": "Apr 15, 2026",
+                "pay_date": "Apr 28, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:12",
         "status": "Open"
     },
     "PTT": {
@@ -5036,82 +5035,13 @@
         "low_52": null,
         "eps": 0.04,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:11",
+        "last_updated": "2026-12-03 12:25:12",
         "status": "Suspended"
-    },
-    "PX": {
-        "symbol": "PX",
-        "pe_ratio": null,
-        "market_cap": 50480343863.64,
-        "outstanding_shares": 5782399068.0,
-        "high_52": 13.88,
-        "low_52": 6.51,
-        "eps": 0.16,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.04,
-                "ex_date": "Mar 09, 2026",
-                "pay_date": "Mar 25, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:12",
-        "status": "Open"
-    },
-    "PXP": {
-        "symbol": "PXP",
-        "pe_ratio": null,
-        "market_cap": 5903902440.41,
-        "outstanding_shares": 2390243903.0,
-        "high_52": 4.28,
-        "low_52": 2.17,
-        "eps": -0.03,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:12",
-        "status": "Open"
-    },
-    "RCB": {
-        "symbol": "RCB",
-        "pe_ratio": null,
-        "market_cap": 48511707426.5,
-        "outstanding_shares": 2419536530.0,
-        "high_52": 26.85,
-        "low_52": 19.6,
-        "eps": 4.06,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.81,
-                "ex_date": "Apr 15, 2026",
-                "pay_date": "Apr 28, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:12",
-        "status": "Open"
-    },
-    "RCI": {
-        "symbol": "RCI",
-        "pe_ratio": null,
-        "market_cap": 6450198039.0,
-        "outstanding_shares": 2804433930.0,
-        "high_52": 3.5,
-        "low_52": 2.0,
-        "eps": 0.4,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.5,
-                "ex_date": "Sep 30, 2026",
-                "pay_date": "Oct 12, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:12",
-        "status": "Open"
     },
     "RCR": {
         "symbol": "RCR",
         "pe_ratio": null,
-        "market_cap": 129185464922.0,
+        "market_cap": 120850918798.0,
         "outstanding_shares": 20836365310.0,
         "high_52": 8.18,
         "low_52": 5.72,
@@ -5142,7 +5072,7 @@
                 "pay_date": "Mar 2, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:12",
+        "last_updated": "2026-12-03 12:25:12",
         "status": "Open"
     },
     "REDC": {
@@ -5161,7 +5091,70 @@
                 "pay_date": "Jan 12, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:12",
+        "last_updated": "2026-12-03 12:25:12",
+        "status": "Open"
+    },
+    "PSE": {
+        "symbol": "PSE",
+        "pe_ratio": null,
+        "market_cap": 16471627800.0,
+        "outstanding_shares": 82358139.0,
+        "high_52": 220.0,
+        "low_52": 195.0,
+        "eps": 14.11,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 5.5,
+                "ex_date": "Sep 30, 2026",
+                "pay_date": "Oct 12, 2026"
+            },
+            {
+                "type": "Cash",
+                "amount": 5.5,
+                "ex_date": "May 07, 2026",
+                "pay_date": "May 15, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:11",
+        "status": "Open"
+    },
+    "PX": {
+        "symbol": "PX",
+        "pe_ratio": null,
+        "market_cap": 50017751938.2,
+        "outstanding_shares": 5782399068.0,
+        "high_52": 13.88,
+        "low_52": 6.51,
+        "eps": 0.16,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.04,
+                "ex_date": "Mar 09, 2026",
+                "pay_date": "Mar 25, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:12",
+        "status": "Open"
+    },
+    "RCI": {
+        "symbol": "RCI",
+        "pe_ratio": null,
+        "market_cap": 6646508414.1,
+        "outstanding_shares": 2804433930.0,
+        "high_52": 3.5,
+        "low_52": 2.0,
+        "eps": 0.4,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.5,
+                "ex_date": "Sep 30, 2026",
+                "pay_date": "Oct 12, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:12",
         "status": "Open"
     },
     "REG": {
@@ -5180,13 +5173,25 @@
                 "pay_date": "Nov 25, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:13",
+        "last_updated": "2026-12-03 12:25:14",
+        "status": "Open"
+    },
+    "RLT": {
+        "symbol": "RLT",
+        "pe_ratio": null,
+        "market_cap": 855409652.39,
+        "outstanding_shares": 9100102685.0,
+        "high_52": 0.124,
+        "low_52": 0.081,
+        "eps": -0.01,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:14",
         "status": "Open"
     },
     "RFM": {
         "symbol": "RFM",
         "pe_ratio": null,
-        "market_cap": 17218397219.38,
+        "market_cap": 17184701725.8,
         "outstanding_shares": 3369549358.0,
         "high_52": 5.73,
         "low_52": 4.54,
@@ -5223,44 +5228,13 @@
                 "pay_date": "Dec 19, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:46:13",
-        "status": "Open"
-    },
-    "RLC": {
-        "symbol": "RLC",
-        "pe_ratio": null,
-        "market_cap": 75536255127.36,
-        "outstanding_shares": 4805105288.0,
-        "high_52": 19.2,
-        "low_52": 15.2,
-        "eps": 2.8,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 1.0,
-                "ex_date": "May 25, 2026",
-                "pay_date": "Jun 8, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:13",
-        "status": "Open"
-    },
-    "RLT": {
-        "symbol": "RLT",
-        "pe_ratio": null,
-        "market_cap": 855409652.39,
-        "outstanding_shares": 9100102685.0,
-        "high_52": 0.124,
-        "low_52": 0.081,
-        "eps": -0.01,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:14",
+        "last_updated": "2026-12-03 12:25:14",
         "status": "Open"
     },
     "ROCK": {
         "symbol": "ROCK",
         "pe_ratio": null,
-        "market_cap": 17065766532.42,
+        "market_cap": 16943431288.46,
         "outstanding_shares": 6116762198.0,
         "high_52": 3.42,
         "low_52": 1.66,
@@ -5273,7 +5247,26 @@
                 "pay_date": "Sep 11, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:14",
+        "last_updated": "2026-12-03 12:25:14",
+        "status": "Open"
+    },
+    "RLC": {
+        "symbol": "RLC",
+        "pe_ratio": null,
+        "market_cap": 74479131964.0,
+        "outstanding_shares": 4805105288.0,
+        "high_52": 19.2,
+        "low_52": 15.2,
+        "eps": 2.8,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 1.0,
+                "ex_date": "May 25, 2026",
+                "pay_date": "Jun 8, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:14",
         "status": "Open"
     },
     "ROX": {
@@ -5285,7 +5278,7 @@
         "low_52": 1.45,
         "eps": -1.46,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:14",
+        "last_updated": "2026-12-03 12:25:14",
         "status": "Suspended"
     },
     "RRHI": {
@@ -5304,7 +5297,7 @@
                 "pay_date": "Jun 10, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:14",
+        "last_updated": "2026-12-03 12:25:14",
         "status": "Suspended"
     },
     "SBS": {
@@ -5323,25 +5316,25 @@
                 "pay_date": "Jul 22, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:14",
+        "last_updated": "2026-12-03 12:25:15",
         "status": "Open"
     },
     "SCC": {
         "symbol": "SCC",
         "pe_ratio": null,
-        "market_cap": 37829873818.0,
+        "market_cap": 38382445008.6,
         "outstanding_shares": 4250547620.0,
         "high_52": 33.2,
         "low_52": 8.16,
         "eps": 3.07,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:14",
+        "last_updated": "2026-12-03 12:25:15",
         "status": "Open"
     },
     "SECB": {
         "symbol": "SECB",
         "pe_ratio": null,
-        "market_cap": 46267287661.8,
+        "market_cap": 46568703216.6,
         "outstanding_shares": 753538887.0,
         "high_52": 74.9,
         "low_52": 60.5,
@@ -5360,38 +5353,7 @@
                 "pay_date": "May 8, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:15",
-        "status": "Open"
-    },
-    "SEVN": {
-        "symbol": "SEVN",
-        "pe_ratio": null,
-        "market_cap": 50453099476.1,
-        "outstanding_shares": 1512836566.0,
-        "high_52": 39.85,
-        "low_52": 29.55,
-        "eps": 2.38,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 1.1,
-                "ex_date": "Jul 31, 2026",
-                "pay_date": "Aug 14, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:15",
-        "status": "Open"
-    },
-    "SFI": {
-        "symbol": "SFI",
-        "pe_ratio": null,
-        "market_cap": 72737478.12,
-        "outstanding_shares": 1818436953.0,
-        "high_52": 0.076,
-        "low_52": 0.04,
-        "eps": -0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:15",
+        "last_updated": "2026-12-03 12:25:15",
         "status": "Open"
     },
     "SGI": {
@@ -5410,13 +5372,63 @@
                 "pay_date": "Aug 7, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:15",
+        "last_updated": "2026-12-03 12:25:16",
+        "status": "Open"
+    },
+    "SFI": {
+        "symbol": "SFI",
+        "pe_ratio": null,
+        "market_cap": 74555915.07,
+        "outstanding_shares": 1818436953.0,
+        "high_52": 0.076,
+        "low_52": 0.04,
+        "eps": -0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:16",
+        "status": "Open"
+    },
+    "SEVN": {
+        "symbol": "SEVN",
+        "pe_ratio": null,
+        "market_cap": 50453099476.1,
+        "outstanding_shares": 1512836566.0,
+        "high_52": 39.85,
+        "low_52": 29.55,
+        "eps": 2.38,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 1.1,
+                "ex_date": "Jul 31, 2026",
+                "pay_date": "Aug 14, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:16",
+        "status": "Open"
+    },
+    "SHLPH": {
+        "symbol": "SHLPH",
+        "pe_ratio": null,
+        "market_cap": 10810076153.4,
+        "outstanding_shares": 1613444202.0,
+        "high_52": 13.0,
+        "low_52": 5.82,
+        "eps": 1.31,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.3,
+                "ex_date": "Apr 10, 2026",
+                "pay_date": "May 5, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:16",
         "status": "Open"
     },
     "SGP": {
         "symbol": "SGP",
         "pe_ratio": null,
-        "market_cap": 106370493200.0,
+        "market_cap": 103210973600.0,
         "outstanding_shares": 5265866000.0,
         "high_52": 34.45,
         "low_52": 15.62,
@@ -5441,32 +5453,13 @@
                 "pay_date": "Dec 19, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:46:16",
-        "status": "Open"
-    },
-    "SHLPH": {
-        "symbol": "SHLPH",
-        "pe_ratio": null,
-        "market_cap": 10971420573.6,
-        "outstanding_shares": 1613444202.0,
-        "high_52": 13.0,
-        "low_52": 5.82,
-        "eps": 1.31,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.3,
-                "ex_date": "Apr 10, 2026",
-                "pay_date": "May 5, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:16",
+        "last_updated": "2026-12-03 12:25:16",
         "status": "Open"
     },
     "SHNG": {
         "symbol": "SHNG",
         "pe_ratio": null,
-        "market_cap": 12958233100.64,
+        "market_cap": 13577560417.95,
         "outstanding_shares": 4764056287.0,
         "high_52": 3.95,
         "low_52": 2.7,
@@ -5485,13 +5478,13 @@
                 "pay_date": "Apr 21, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:16",
+        "last_updated": "2026-12-03 12:25:16",
         "status": "Open"
     },
     "SLF": {
         "symbol": "SLF",
         "pe_ratio": null,
-        "market_cap": 2435111063170.0,
+        "market_cap": 2479486663410.0,
         "outstanding_shares": 554695003.0,
         "high_52": 5100.0,
         "low_52": 3350.0,
@@ -5528,7 +5521,7 @@
                 "pay_date": "Dec 31, 2025"
             }
         ],
-        "last_updated": "2026-12-02 07:46:16",
+        "last_updated": "2026-12-03 12:25:17",
         "status": "Open"
     },
     "SLI": {
@@ -5547,37 +5540,24 @@
                 "pay_date": "Dec 18, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:16",
-        "status": "Open"
-    },
-    "SM": {
-        "symbol": "SM",
-        "pe_ratio": null,
-        "market_cap": 737603521000.0,
-        "outstanding_shares": 1209186100.0,
-        "high_52": 757.5,
-        "low_52": 486.2,
-        "eps": 74.16,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 17.0,
-                "ex_date": "May 13, 2026",
-                "pay_date": "May 28, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:17",
+        "last_updated": "2026-12-03 12:25:17",
         "status": "Open"
     },
     "SMC": {
         "symbol": "SMC",
         "pe_ratio": null,
-        "market_cap": 149947095385.2,
+        "market_cap": 148993536750.0,
         "outstanding_shares": 2383896588.0,
         "high_52": 86.0,
         "low_52": 55.0,
         "eps": 13.65,
         "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.35,
+                "ex_date": "Dec 22, 2026",
+                "pay_date": "Jan 15, 2027"
+            },
             {
                 "type": "Cash",
                 "amount": 1.62155625,
@@ -5963,13 +5943,32 @@
                 "pay_date": "Jan 2, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:17",
+        "last_updated": "2026-12-03 12:25:17",
+        "status": "Open"
+    },
+    "SM": {
+        "symbol": "SM",
+        "pe_ratio": null,
+        "market_cap": 715838171200.0,
+        "outstanding_shares": 1209186100.0,
+        "high_52": 757.5,
+        "low_52": 486.2,
+        "eps": 74.16,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 17.0,
+                "ex_date": "May 13, 2026",
+                "pay_date": "May 28, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:17",
         "status": "Open"
     },
     "SMPH": {
         "symbol": "SMPH",
         "pe_ratio": null,
-        "market_cap": 486138110927.4,
+        "market_cap": 470786381108.64,
         "outstanding_shares": 28429129294.0,
         "high_52": 24.15,
         "low_52": 15.4,
@@ -5982,7 +5981,7 @@
                 "pay_date": "May 27, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:17",
+        "last_updated": "2026-12-03 12:25:18",
         "status": "Open"
     },
     "SOC": {
@@ -5994,8 +5993,20 @@
         "low_52": 0.182,
         "eps": 0.05,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:17",
+        "last_updated": "2026-12-03 12:25:18",
         "status": "Suspended"
+    },
+    "SPM": {
+        "symbol": "SPM",
+        "pe_ratio": null,
+        "market_cap": 318046955.6,
+        "outstanding_shares": 133074040.0,
+        "high_52": 3.17,
+        "low_52": 1.88,
+        "eps": 0.04,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:18",
+        "status": "Open"
     },
     "SPC": {
         "symbol": "SPC",
@@ -6019,19 +6030,7 @@
                 "pay_date": "Jan 9, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:17",
-        "status": "Open"
-    },
-    "SPM": {
-        "symbol": "SPM",
-        "pe_ratio": null,
-        "market_cap": 318046955.6,
-        "outstanding_shares": 133074040.0,
-        "high_52": 3.17,
-        "low_52": 1.88,
-        "eps": 0.04,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:18",
+        "last_updated": "2026-12-03 12:25:18",
         "status": "Open"
     },
     "SPNEC": {
@@ -6043,25 +6042,25 @@
         "low_52": 1.06,
         "eps": -0.08,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:18",
+        "last_updated": "2026-12-03 12:25:18",
         "status": "Open"
     },
     "SRDC": {
         "symbol": "SRDC",
         "pe_ratio": null,
-        "market_cap": 3597000000.0,
+        "market_cap": 3102000000.0,
         "outstanding_shares": 110000000.0,
         "high_52": 58.0,
         "low_52": 1.2,
         "eps": 0.01,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:18",
+        "last_updated": "2026-12-03 12:25:18",
         "status": "Open"
     },
     "SSI": {
         "symbol": "SSI",
         "pe_ratio": null,
-        "market_cap": 5722811377.5,
+        "market_cap": 5886320274.0,
         "outstanding_shares": 3270177930.0,
         "high_52": 2.9,
         "low_52": 1.72,
@@ -6074,13 +6073,13 @@
                 "pay_date": "Jun 26, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:18",
+        "last_updated": "2026-12-03 12:25:19",
         "status": "Open"
     },
     "STI": {
         "symbol": "STI",
         "pe_ratio": null,
-        "market_cap": 10300999200.96,
+        "market_cap": 10499095339.44,
         "outstanding_shares": 9904806924.0,
         "high_52": 1.46,
         "low_52": 1.01,
@@ -6093,19 +6092,7 @@
                 "pay_date": "Jan 30, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:19",
-        "status": "Open"
-    },
-    "STN": {
-        "symbol": "STN",
-        "pe_ratio": null,
-        "market_cap": 2995274000.0,
-        "outstanding_shares": 1576460000.0,
-        "high_52": 2.18,
-        "low_52": 1.8,
-        "eps": 0.04,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:19",
+        "last_updated": "2026-12-03 12:25:19",
         "status": "Open"
     },
     "STR": {
@@ -6124,19 +6111,31 @@
                 "pay_date": "Feb 5, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:19",
+        "last_updated": "2026-12-03 12:25:19",
         "status": "Suspended"
+    },
+    "STN": {
+        "symbol": "STN",
+        "pe_ratio": null,
+        "market_cap": 2995274000.0,
+        "outstanding_shares": 1576460000.0,
+        "high_52": 2.18,
+        "low_52": 1.8,
+        "eps": 0.04,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:19",
+        "status": "Open"
     },
     "SUN": {
         "symbol": "SUN",
         "pe_ratio": null,
-        "market_cap": 2537500000.0,
+        "market_cap": 2646250000.0,
         "outstanding_shares": 7250000000.0,
         "high_52": 0.83,
         "low_52": 0.33,
         "eps": -4.15,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:19",
+        "last_updated": "2026-12-03 12:25:20",
         "status": "Open"
     },
     "T": {
@@ -6148,25 +6147,13 @@
         "low_52": 0.27,
         "eps": -0.01,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:19",
+        "last_updated": "2026-12-03 12:25:20",
         "status": "Suspended"
-    },
-    "TBGI": {
-        "symbol": "TBGI",
-        "pe_ratio": null,
-        "market_cap": 466861506.0,
-        "outstanding_shares": 3795622000.0,
-        "high_52": 0.143,
-        "low_52": 0.11,
-        "eps": 0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:20",
-        "status": "Open"
     },
     "TECH": {
         "symbol": "TECH",
         "pe_ratio": null,
-        "market_cap": 615025359.0,
+        "market_cap": 628395475.5,
         "outstanding_shares": 668505825.0,
         "high_52": 1.73,
         "low_52": 0.51,
@@ -6269,16 +6256,16 @@
                 "pay_date": "TBA"
             }
         ],
-        "last_updated": "2026-12-02 07:46:20",
+        "last_updated": "2026-12-03 12:25:20",
         "status": "Open"
     },
     "TEL": {
         "symbol": "TEL",
         "pe_ratio": null,
-        "market_cap": 203200456387.5,
+        "market_cap": 198663285112.5,
         "outstanding_shares": 216055775.0,
         "high_52": 1445.0,
-        "low_52": 922.0,
+        "low_52": 902.0,
         "eps": 138.63,
         "div_history": [
             {
@@ -6294,7 +6281,19 @@
                 "pay_date": "Apr 16, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:20",
+        "last_updated": "2026-12-03 12:25:20",
+        "status": "Open"
+    },
+    "TBGI": {
+        "symbol": "TBGI",
+        "pe_ratio": null,
+        "market_cap": 455474640.0,
+        "outstanding_shares": 3795622000.0,
+        "high_52": 0.143,
+        "low_52": 0.11,
+        "eps": 0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:20",
         "status": "Open"
     },
     "TFC": {
@@ -6313,7 +6312,7 @@
                 "pay_date": "Feb 4, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:21",
+        "last_updated": "2026-12-03 12:25:20",
         "status": "Open"
     },
     "TFHI": {
@@ -6325,15 +6324,15 @@
         "low_52": 50.3,
         "eps": 45.85,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:21",
+        "last_updated": "2026-12-03 12:25:21",
         "status": "Open"
     },
     "TOP": {
         "symbol": "TOP",
         "pe_ratio": null,
-        "market_cap": 22558605300.0,
+        "market_cap": 22773449160.0,
         "outstanding_shares": 10742193000.0,
-        "high_52": 2.15,
+        "high_52": 2.19,
         "low_52": 1.33,
         "eps": 0.01,
         "div_history": [
@@ -6362,25 +6361,13 @@
                 "pay_date": "Jul 2, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:21",
-        "status": "Open"
-    },
-    "TUGS": {
-        "symbol": "TUGS",
-        "pe_ratio": null,
-        "market_cap": 1368717911.1,
-        "outstanding_shares": 894586870.0,
-        "high_52": 2.12,
-        "low_52": 0.455,
-        "eps": 0.07,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:21",
+        "last_updated": "2026-12-03 12:25:21",
         "status": "Open"
     },
     "UBP": {
         "symbol": "UBP",
         "pe_ratio": null,
-        "market_cap": 67986314472.0,
+        "market_cap": 65664830563.2,
         "outstanding_shares": 3316405584.0,
         "high_52": 28.95,
         "low_52": 19.7,
@@ -6393,7 +6380,19 @@
                 "pay_date": "Mar 23, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:21",
+        "last_updated": "2026-12-03 12:25:21",
+        "status": "Open"
+    },
+    "TUGS": {
+        "symbol": "TUGS",
+        "pe_ratio": null,
+        "market_cap": 1476068335.5,
+        "outstanding_shares": 894586870.0,
+        "high_52": 2.12,
+        "low_52": 0.455,
+        "eps": 0.07,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:21",
         "status": "Open"
     },
     "UNH": {
@@ -6405,25 +6404,25 @@
         "low_52": 65.2,
         "eps": 37.9,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:21",
+        "last_updated": "2026-12-03 12:25:22",
         "status": "Suspended"
     },
     "UPM": {
         "symbol": "UPM",
         "pe_ratio": null,
-        "market_cap": 2053777368.6,
+        "market_cap": 2081161066.85,
         "outstanding_shares": 273836982480.0,
         "high_52": 0.011,
         "low_52": 0.0041,
         "eps": -0.0,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:22",
+        "last_updated": "2026-12-03 12:25:22",
         "status": "Open"
     },
     "UPSON": {
         "symbol": "UPSON",
         "pe_ratio": null,
-        "market_cap": 2562501066.0,
+        "market_cap": 2593751079.0,
         "outstanding_shares": 3125001300.0,
         "high_52": 1.1,
         "low_52": 0.61,
@@ -6436,14 +6435,14 @@
                 "pay_date": "Jun 24, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:22",
+        "last_updated": "2026-12-03 12:25:22",
         "status": "Open"
     },
     "URC": {
         "symbol": "URC",
         "pe_ratio": null,
-        "market_cap": 132306894799.2,
-        "outstanding_shares": 2103448248.0,
+        "market_cap": 130370391376.0,
+        "outstanding_shares": 2102748248.0,
         "high_52": 82.0,
         "low_52": 55.1,
         "eps": 4.77,
@@ -6461,26 +6460,7 @@
                 "pay_date": "May 7, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:22",
-        "status": "Open"
-    },
-    "V": {
-        "symbol": "V",
-        "pe_ratio": null,
-        "market_cap": 5415825045.8,
-        "outstanding_shares": 4166019266.0,
-        "high_52": 1.49,
-        "low_52": 0.77,
-        "eps": 0.1,
-        "div_history": [
-            {
-                "type": "Cash",
-                "amount": 0.08,
-                "ex_date": "Dec 19, 2025",
-                "pay_date": "Jan 21, 2026"
-            }
-        ],
-        "last_updated": "2026-12-02 07:46:23",
+        "last_updated": "2026-12-03 12:25:22",
         "status": "Open"
     },
     "VITA": {
@@ -6499,7 +6479,26 @@
                 "pay_date": "Apr 30, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:23",
+        "last_updated": "2026-12-03 12:25:22",
+        "status": "Open"
+    },
+    "V": {
+        "symbol": "V",
+        "pe_ratio": null,
+        "market_cap": 5415825045.8,
+        "outstanding_shares": 4166019266.0,
+        "high_52": 1.49,
+        "low_52": 0.77,
+        "eps": 0.1,
+        "div_history": [
+            {
+                "type": "Cash",
+                "amount": 0.08,
+                "ex_date": "Dec 19, 2025",
+                "pay_date": "Jan 21, 2026"
+            }
+        ],
+        "last_updated": "2026-12-03 12:25:22",
         "status": "Open"
     },
     "VLL": {
@@ -6511,6 +6510,54 @@
         "low_52": 0.83,
         "eps": 0.19,
         "div_history": [
+            {
+                "type": "Cash",
+                "amount": 2.1,
+                "ex_date": "Sep 16, 2027",
+                "pay_date": "Oct 4, 2027"
+            },
+            {
+                "type": "Cash",
+                "amount": 1.9973,
+                "ex_date": "Sep 16, 2027",
+                "pay_date": "Oct 4, 2027"
+            },
+            {
+                "type": "Cash",
+                "amount": 2.1,
+                "ex_date": "Jun 17, 2027",
+                "pay_date": "Jul 4, 2027"
+            },
+            {
+                "type": "Cash",
+                "amount": 1.9973,
+                "ex_date": "Jun 17, 2027",
+                "pay_date": "Jul 4, 2027"
+            },
+            {
+                "type": "Cash",
+                "amount": 2.1,
+                "ex_date": "Mar 16, 2027",
+                "pay_date": "Apr 4, 2027"
+            },
+            {
+                "type": "Cash",
+                "amount": 1.9973,
+                "ex_date": "Mar 16, 2027",
+                "pay_date": "Apr 4, 2027"
+            },
+            {
+                "type": "Cash",
+                "amount": 2.1,
+                "ex_date": "Dec 17, 2026",
+                "pay_date": "Jan 4, 2027"
+            },
+            {
+                "type": "Cash",
+                "amount": 1.9973,
+                "ex_date": "Dec 17, 2026",
+                "pay_date": "Jan 4, 2027"
+            },
             {
                 "type": "Cash",
                 "amount": 1.9973,
@@ -6566,7 +6613,7 @@
                 "pay_date": "Jan 4, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:23",
+        "last_updated": "2026-12-03 12:25:23",
         "status": "Suspended"
     },
     "VMC": {
@@ -6585,7 +6632,7 @@
                 "pay_date": "Mar 5, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:23",
+        "last_updated": "2026-12-03 12:25:23",
         "status": "Open"
     },
     "VREIT": {
@@ -6610,13 +6657,13 @@
                 "pay_date": "Jan 9, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:23",
+        "last_updated": "2026-12-03 12:25:23",
         "status": "Suspended"
     },
     "VVT": {
         "symbol": "VVT",
         "pe_ratio": null,
-        "market_cap": 21390244988.2,
+        "market_cap": 21287899318.4,
         "outstanding_shares": 1023456698.0,
         "high_52": 23.0,
         "low_52": 18.24,
@@ -6629,7 +6676,7 @@
                 "pay_date": "Jun 11, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:23",
+        "last_updated": "2026-12-03 12:25:23",
         "status": "Open"
     },
     "WEB": {
@@ -6641,19 +6688,7 @@
         "low_52": 5.67,
         "eps": -0.16,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:24",
-        "status": "Open"
-    },
-    "WIN": {
-        "symbol": "WIN",
-        "pe_ratio": null,
-        "market_cap": 1048331403.84,
-        "outstanding_shares": 3276035637.0,
-        "high_52": 0.38,
-        "low_52": 0.26,
-        "eps": -0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:24",
+        "last_updated": "2026-12-03 12:25:24",
         "status": "Open"
     },
     "WLCON": {
@@ -6678,43 +6713,7 @@
                 "pay_date": "May 12, 2026"
             }
         ],
-        "last_updated": "2026-12-02 07:46:24",
-        "status": "Open"
-    },
-    "WPI": {
-        "symbol": "WPI",
-        "pe_ratio": null,
-        "market_cap": 1299475711.56,
-        "outstanding_shares": 2498991753.0,
-        "high_52": 0.55,
-        "low_52": 0.355,
-        "eps": 0.02,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:25",
-        "status": "Open"
-    },
-    "X": {
-        "symbol": "X",
-        "pe_ratio": null,
-        "market_cap": 632269688.2,
-        "outstanding_shares": 2713603812.0,
-        "high_52": 0.285,
-        "low_52": 0.172,
-        "eps": -0.1,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:25",
-        "status": "Open"
-    },
-    "ZHI": {
-        "symbol": "ZHI",
-        "pe_ratio": null,
-        "market_cap": 216226539.75,
-        "outstanding_shares": 2737044807.0,
-        "high_52": 0.081,
-        "low_52": 0.045,
-        "eps": -0.0,
-        "div_history": [],
-        "last_updated": "2026-12-02 07:46:25",
+        "last_updated": "2026-12-03 12:25:24",
         "status": "Open"
     },
     "XG": {
@@ -6726,7 +6725,55 @@
         "low_52": 2.27,
         "eps": 0.03,
         "div_history": [],
-        "last_updated": "2026-12-02 07:46:25",
+        "last_updated": "2026-12-03 12:25:25",
+        "status": "Open"
+    },
+    "WPI": {
+        "symbol": "WPI",
+        "pe_ratio": null,
+        "market_cap": 1299475711.56,
+        "outstanding_shares": 2498991753.0,
+        "high_52": 0.55,
+        "low_52": 0.355,
+        "eps": 0.02,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:24",
+        "status": "Open"
+    },
+    "WIN": {
+        "symbol": "WIN",
+        "pe_ratio": null,
+        "market_cap": 1048331403.84,
+        "outstanding_shares": 3276035637.0,
+        "high_52": 0.38,
+        "low_52": 0.26,
+        "eps": -0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:24",
+        "status": "Open"
+    },
+    "X": {
+        "symbol": "X",
+        "pe_ratio": null,
+        "market_cap": 651264914.88,
+        "outstanding_shares": 2713603812.0,
+        "high_52": 0.285,
+        "low_52": 0.172,
+        "eps": -0.1,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:25",
+        "status": "Open"
+    },
+    "ZHI": {
+        "symbol": "ZHI",
+        "pe_ratio": null,
+        "market_cap": 210752450.14,
+        "outstanding_shares": 2737044807.0,
+        "high_52": 0.081,
+        "low_52": 0.045,
+        "eps": -0.0,
+        "div_history": [],
+        "last_updated": "2026-12-03 12:25:25",
         "status": "Open"
     }
 }
